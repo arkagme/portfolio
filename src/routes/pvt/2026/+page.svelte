@@ -16,9 +16,10 @@
 	import TeamShare from '$lib/components/yir/TeamShare.svelte';
 	import YearCalendar from '$lib/components/yir/YearCalendar.svelte';
 	import type { YearData } from '$lib/components/yir/types';
-	import yearData from '$lib/data/year-2026.json';
 
-	const data = yearData as YearData;
+	// The data arrives from +page.server.ts (after the /pvt password check), never in the client bundle.
+	let { data: pageData } = $props();
+	const data = pageData.year as YearData;
 
 	const MONTHS = [
 		'Jan',

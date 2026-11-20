@@ -1,0 +1,153 @@
+/*
+ * Tokens and shared styles for the neobrutalist version at /pvt/2026-neo.
+ * The page ignores the site's Rose Pine palette: every colour is a custom
+ * property, defined once, here. Hard black borders and solid offset block
+ * shadows are the depth system. Light only, no gradients, no blur.
+ */
+
+.neo,
+body.neo-body {
+	--bg: hsl(48 96% 89%);
+	--panel: #ffffff;
+	--main: hsl(45 100% 50%);
+	--ink: #000000;
+	--ink-2: #2b2b2b;
+	--ink-3: #555555;
+	--border: 2px solid #000;
+	--shadow: 4px 4px 0 0 #000;
+	--shadow-lg: 8px 8px 0 0 #000;
+	--radius: 5px;
+	--c-blue: #0099ff;
+	--c-orange: #ff7a05;
+	--c-green: #00d696;
+	--c-violet: #7a83ff;
+	--ramp-0: #ffffff;
+	--ramp-1: #ffe9a3;
+	--ramp-2: #ffd54d;
+	--ramp-3: #ffbf00;
+	--ramp-4: #000000;
+
+	font-family: 'DM Sans Variable', system-ui, sans-serif;
+	font-size: 16px;
+	font-weight: 500;
+	line-height: 1.5;
+	font-variant-numeric: tabular-nums;
+	color: var(--ink);
+	background: var(--bg);
+}
+
+.neo {
+	min-height: 100vh;
+	color-scheme: light;
+	-webkit-font-smoothing: antialiased;
+	text-rendering: optimizeLegibility;
+}
+
+.neo ::selection,
+.neo::selection {
+	background: var(--main);
+	color: var(--ink);
+}
+
+.neo :focus-visible,
+.neo:focus-visible {
+	outline: 3px solid var(--c-blue);
+	outline-offset: 2px;
+}
+
+.neo a {
+	color: inherit;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+/* Layout ------------------------------------------------------------------ */
+
+.neo-wrap {
+	width: 100%;
+	max-width: 1200px;
+	margin-inline: auto;
+	padding: 0 32px 96px;
+}
+
+.neo-topbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	height: 48px;
+	padding: 0 16px;
+	background: var(--ink);
+	color: #ffffff;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 1.3;
+}
+
+.neo-topbar a {
+	color: #ffffff;
+	text-decoration: none;
+}
+
+.neo-topbar a:hover {
+	text-decoration: underline;
+}
+
+.neo-section {
+	margin-top: 56px;
+}
+
+.neo-stack {
+	display: flex;
+	flex-direction: column;
+	gap: 32px;
+}
+
+/* Shared type ------------------------------------------------------------- */
+
+.neo-meta {
+	margin: 0;
+	font-size: 13px;
+	font-weight: 500;
+	color: var(--ink-3);
+}
+
+.neo-panel-title {
+	margin: 0;
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 1.3;
+	letter-spacing: -0.01em;
+}
+
+.neo-head-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	flex-wrap: wrap;
+	width: 100%;
+}
+
+/* Visually hidden, still read by screen readers. */
+.sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+@media (max-width: 639px) {
+	.neo-wrap {
+		padding-inline: 16px;
+	}
+
+	.neo-section {
+		margin-top: 40px;
+	}
+}
