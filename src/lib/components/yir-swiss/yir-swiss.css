@@ -1,0 +1,178 @@
+/*
+ * Tokens and shared styles for the Swiss timetable version at /pvt/2026-swiss.
+ * This page ignores the site's Rose Pine palette: every colour is a custom
+ * property, defined once, here, and nothing else in the codebase reads them.
+ * Light only: a timetable printed on white stock.
+ */
+
+.sw,
+body.sw-body {
+	--bg: #ffffff;
+	--bg-2: #f4f4f2;
+	--ink: #111111;
+	--ink-2: #4a4a4a;
+	--ink-3: #767676;
+	--rule: rgba(17, 17, 17, 0.12);
+	--rule-strong: #111111;
+	--signal: #1747e6;
+	--signal-ink: #1238b8;
+	--signal-soft: #dfe6fd;
+
+	/* Neutral chart steps, darkest first. */
+	--n1: #111111;
+	--n2: #5c5c5c;
+	--n3: #9a9a9a;
+	--n4: #cdcdcd;
+	--n5: #e6e6e6;
+
+	/* The cobalt ramp: calendar fills only. */
+	--c1: #c7d3fb;
+	--c2: #8aa3f5;
+	--c3: #4d73ee;
+
+	/* Route tag colours: inside the tags, never on a chart mark. */
+	--route-s: #1747e6;
+	--route-a: #0f7b6c;
+	--route-p: #a16207;
+	--route-g: #374151;
+	--route-o: #6b7280;
+	--route-x: #111111;
+
+	--ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+	font-family: 'Archivo Variable', system-ui, sans-serif;
+	font-variant-numeric: tabular-nums;
+	font-feature-settings: 'tnum' 1;
+	font-size: 15px;
+	line-height: 1.55;
+	color: var(--ink);
+	background: var(--bg);
+}
+
+.sw {
+	min-height: 100vh;
+	color-scheme: light;
+	-webkit-font-smoothing: antialiased;
+	text-rendering: optimizeLegibility;
+}
+
+.sw ::selection,
+.sw::selection {
+	background: var(--signal-soft);
+	color: var(--ink);
+}
+
+.sw :focus-visible,
+.sw:focus-visible {
+	outline: 2px solid var(--signal);
+	outline-offset: 2px;
+}
+
+.sw a {
+	color: var(--ink);
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-decoration-color: var(--rule);
+	text-underline-offset: 3px;
+	transition: text-decoration-color 120ms var(--ease);
+}
+
+.sw a:hover {
+	text-decoration-color: var(--signal);
+}
+
+/* Layout ------------------------------------------------------------------ */
+
+.sw-wrap {
+	width: 100%;
+	max-width: 1280px;
+	margin-inline: auto;
+	padding-inline: 32px;
+}
+
+.sw-grid {
+	display: grid;
+	grid-template-columns: repeat(12, minmax(0, 1fr));
+	gap: 24px;
+}
+
+@media (max-width: 899px) {
+	.sw-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+@media (max-width: 639px) {
+	.sw-wrap {
+		padding-inline: 16px;
+	}
+}
+
+/* Section rhythm: a full-width rule, then the header row. */
+.sw-section {
+	margin-top: 96px;
+}
+
+@media (max-width: 639px) {
+	.sw-section {
+		margin-top: 64px;
+	}
+}
+
+.sw-rule {
+	height: 2px;
+	background: var(--rule-strong);
+}
+
+.sw-head {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 24px;
+	margin: 20px 0 32px;
+}
+
+.sw-head h2 {
+	margin: 0;
+	font-size: 28px;
+	font-weight: 600;
+	line-height: 1.15;
+	letter-spacing: -0.02em;
+	font-variation-settings: 'wdth' 112;
+}
+
+.sw-head p {
+	margin: 0;
+	text-align: right;
+}
+
+@media (max-width: 639px) {
+	.sw-head {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 4px;
+	}
+
+	.sw-head p {
+		text-align: left;
+	}
+}
+
+.sw-meta {
+	font-size: 12px;
+	font-weight: 500;
+	color: var(--ink-3);
+}
+
+/* Visually hidden, still read by screen readers and crawlers. */
+.sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}

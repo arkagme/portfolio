@@ -1,0 +1,3515 @@
+{
+ "period": {
+  "start": "2025-12-01",
+  "end": "2026-11-20",
+  "label": "December 2025 to 20 November 2026"
+ },
+ "author": {
+  "login": "arkagme",
+  "name": "Arkaprava Gaine"
+ },
+ "totals": {
+  "commits": 612,
+  "mergeCommits": 80,
+  "repos": 30,
+  "activeDays": 171,
+  "calendarDays": 355,
+  "weekendDays": 39,
+  "longestStreak": {
+   "days": 14,
+   "from": "2026-10-30",
+   "to": "2026-11-12"
+  },
+  "linesAdded": 374621,
+  "linesRemoved": 56615,
+  "docsAdded": 33725,
+  "importedLines": 172557,
+  "prsOpened": 40,
+  "prsMerged": 34,
+  "branchOnlyCommits": 120,
+  "securityIssuesClosed": 23,
+  "sharedRepoCommitShare": {
+   "mine": 455,
+   "total": 1259,
+   "pct": 36.1,
+   "repos": 18,
+   "scope": "DemocratiseResearch repositories with other contributors"
+  }
+ },
+ "busiestDays": [
+  {
+   "date": "2026-11-07",
+   "commits": 28
+  },
+  {
+   "date": "2026-11-17",
+   "commits": 20
+  },
+  {
+   "date": "2026-02-10",
+   "commits": 17
+  },
+  {
+   "date": "2026-04-21",
+   "commits": 13
+  },
+  {
+   "date": "2026-02-19",
+   "commits": 12
+  }
+ ],
+ "daily": [
+  {
+   "date": "2025-12-01",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-02",
+   "commits": 6
+  },
+  {
+   "date": "2025-12-03",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-04",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-05",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-06",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-07",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-08",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-09",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-10",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-11",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-12",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-13",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-14",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-15",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-16",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-17",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-18",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-19",
+   "commits": 2
+  },
+  {
+   "date": "2025-12-20",
+   "commits": 2
+  },
+  {
+   "date": "2025-12-21",
+   "commits": 2
+  },
+  {
+   "date": "2025-12-22",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-23",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-24",
+   "commits": 3
+  },
+  {
+   "date": "2025-12-25",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-26",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-27",
+   "commits": 1
+  },
+  {
+   "date": "2025-12-28",
+   "commits": 2
+  },
+  {
+   "date": "2025-12-29",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-30",
+   "commits": 0
+  },
+  {
+   "date": "2025-12-31",
+   "commits": 0
+  },
+  {
+   "date": "2026-01-01",
+   "commits": 0
+  },
+  {
+   "date": "2026-01-02",
+   "commits": 0
+  },
+  {
+   "date": "2026-01-03",
+   "commits": 0
+  },
+  {
+   "date": "2026-01-04",
+   "commits": 4
+  },
+  {
+   "date": "2026-01-05",
+   "commits": 0
+  },
+  {
+   "date": "2026-01-06",
+   "commits": 0
+  },
+  {
+   "date": "2026-01-07",
+   "commits": 0
+  },
+  {
+   "date": "2026-01-08",
+   "commits": 0
+  },
+  {
+   "date": "2026-01-09",
+   "commits": 2
+  },
+  {
+   "date": "2026-01-10",
+   "commits": 0
+  },
+  {
+   "date": "2026-01-11",
+   "commits": 2
+  },
+  {
+   "date": "2026-01-12",
+   "commits": 1
+  },
+  {
+   "date": "2026-01-13",
+   "commits": 0
+  },
+  {
+   "date": "2026-01-14",
+   "commits": 0
+  },
+  {
+   "date": "2026-01-15",
+   "commits": 0
+  },
+  {
+   "date": "2026-01-16",
+   "commits": 2
+  },
+  {
+   "date": "2026-01-17",
+   "commits": 3
+  },
+  {
+   "date": "2026-01-18",
+   "commits": 1
+  },
+  {
+   "date": "2026-01-19",
+   "commits": 2
+  },
+  {
+   "date": "2026-01-20",
+   "commits": 2
+  },
+  {
+   "date": "2026-01-21",
+   "commits": 5
+  },
+  {
+   "date": "2026-01-22",
+   "commits": 6
+  },
+  {
+   "date": "2026-01-23",
+   "commits": 1
+  },
+  {
+   "date": "2026-01-24",
+   "commits": 0
+  },
+  {
+   "date": "2026-01-25",
+   "commits": 1
+  },
+  {
+   "date": "2026-01-26",
+   "commits": 0
+  },
+  {
+   "date": "2026-01-27",
+   "commits": 3
+  },
+  {
+   "date": "2026-01-28",
+   "commits": 9
+  },
+  {
+   "date": "2026-01-29",
+   "commits": 6
+  },
+  {
+   "date": "2026-01-30",
+   "commits": 1
+  },
+  {
+   "date": "2026-01-31",
+   "commits": 0
+  },
+  {
+   "date": "2026-02-01",
+   "commits": 0
+  },
+  {
+   "date": "2026-02-02",
+   "commits": 2
+  },
+  {
+   "date": "2026-02-03",
+   "commits": 6
+  },
+  {
+   "date": "2026-02-04",
+   "commits": 3
+  },
+  {
+   "date": "2026-02-05",
+   "commits": 3
+  },
+  {
+   "date": "2026-02-06",
+   "commits": 3
+  },
+  {
+   "date": "2026-02-07",
+   "commits": 5
+  },
+  {
+   "date": "2026-02-08",
+   "commits": 0
+  },
+  {
+   "date": "2026-02-09",
+   "commits": 0
+  },
+  {
+   "date": "2026-02-10",
+   "commits": 17
+  },
+  {
+   "date": "2026-02-11",
+   "commits": 5
+  },
+  {
+   "date": "2026-02-12",
+   "commits": 0
+  },
+  {
+   "date": "2026-02-13",
+   "commits": 0
+  },
+  {
+   "date": "2026-02-14",
+   "commits": 0
+  },
+  {
+   "date": "2026-02-15",
+   "commits": 1
+  },
+  {
+   "date": "2026-02-16",
+   "commits": 2
+  },
+  {
+   "date": "2026-02-17",
+   "commits": 1
+  },
+  {
+   "date": "2026-02-18",
+   "commits": 5
+  },
+  {
+   "date": "2026-02-19",
+   "commits": 12
+  },
+  {
+   "date": "2026-02-20",
+   "commits": 7
+  },
+  {
+   "date": "2026-02-21",
+   "commits": 0
+  },
+  {
+   "date": "2026-02-22",
+   "commits": 0
+  },
+  {
+   "date": "2026-02-23",
+   "commits": 0
+  },
+  {
+   "date": "2026-02-24",
+   "commits": 0
+  },
+  {
+   "date": "2026-02-25",
+   "commits": 1
+  },
+  {
+   "date": "2026-02-26",
+   "commits": 8
+  },
+  {
+   "date": "2026-02-27",
+   "commits": 10
+  },
+  {
+   "date": "2026-02-28",
+   "commits": 0
+  },
+  {
+   "date": "2026-03-01",
+   "commits": 0
+  },
+  {
+   "date": "2026-03-02",
+   "commits": 0
+  },
+  {
+   "date": "2026-03-03",
+   "commits": 0
+  },
+  {
+   "date": "2026-03-04",
+   "commits": 1
+  },
+  {
+   "date": "2026-03-05",
+   "commits": 0
+  },
+  {
+   "date": "2026-03-06",
+   "commits": 0
+  },
+  {
+   "date": "2026-03-07",
+   "commits": 3
+  },
+  {
+   "date": "2026-03-08",
+   "commits": 0
+  },
+  {
+   "date": "2026-03-09",
+   "commits": 0
+  },
+  {
+   "date": "2026-03-10",
+   "commits": 0
+  },
+  {
+   "date": "2026-03-11",
+   "commits": 2
+  },
+  {
+   "date": "2026-03-12",
+   "commits": 0
+  },
+  {
+   "date": "2026-03-13",
+   "commits": 0
+  },
+  {
+   "date": "2026-03-14",
+   "commits": 0
+  },
+  {
+   "date": "2026-03-15",
+   "commits": 0
+  },
+  {
+   "date": "2026-03-16",
+   "commits": 0
+  },
+  {
+   "date": "2026-03-17",
+   "commits": 2
+  },
+  {
+   "date": "2026-03-18",
+   "commits": 1
+  },
+  {
+   "date": "2026-03-19",
+   "commits": 0
+  },
+  {
+   "date": "2026-03-20",
+   "commits": 0
+  },
+  {
+   "date": "2026-03-21",
+   "commits": 1
+  },
+  {
+   "date": "2026-03-22",
+   "commits": 0
+  },
+  {
+   "date": "2026-03-23",
+   "commits": 3
+  },
+  {
+   "date": "2026-03-24",
+   "commits": 2
+  },
+  {
+   "date": "2026-03-25",
+   "commits": 5
+  },
+  {
+   "date": "2026-03-26",
+   "commits": 2
+  },
+  {
+   "date": "2026-03-27",
+   "commits": 0
+  },
+  {
+   "date": "2026-03-28",
+   "commits": 1
+  },
+  {
+   "date": "2026-03-29",
+   "commits": 0
+  },
+  {
+   "date": "2026-03-30",
+   "commits": 1
+  },
+  {
+   "date": "2026-03-31",
+   "commits": 2
+  },
+  {
+   "date": "2026-04-01",
+   "commits": 0
+  },
+  {
+   "date": "2026-04-02",
+   "commits": 0
+  },
+  {
+   "date": "2026-04-03",
+   "commits": 0
+  },
+  {
+   "date": "2026-04-04",
+   "commits": 0
+  },
+  {
+   "date": "2026-04-05",
+   "commits": 0
+  },
+  {
+   "date": "2026-04-06",
+   "commits": 0
+  },
+  {
+   "date": "2026-04-07",
+   "commits": 0
+  },
+  {
+   "date": "2026-04-08",
+   "commits": 0
+  },
+  {
+   "date": "2026-04-09",
+   "commits": 0
+  },
+  {
+   "date": "2026-04-10",
+   "commits": 0
+  },
+  {
+   "date": "2026-04-11",
+   "commits": 2
+  },
+  {
+   "date": "2026-04-12",
+   "commits": 2
+  },
+  {
+   "date": "2026-04-13",
+   "commits": 4
+  },
+  {
+   "date": "2026-04-14",
+   "commits": 0
+  },
+  {
+   "date": "2026-04-15",
+   "commits": 4
+  },
+  {
+   "date": "2026-04-16",
+   "commits": 0
+  },
+  {
+   "date": "2026-04-17",
+   "commits": 0
+  },
+  {
+   "date": "2026-04-18",
+   "commits": 0
+  },
+  {
+   "date": "2026-04-19",
+   "commits": 0
+  },
+  {
+   "date": "2026-04-20",
+   "commits": 7
+  },
+  {
+   "date": "2026-04-21",
+   "commits": 13
+  },
+  {
+   "date": "2026-04-22",
+   "commits": 0
+  },
+  {
+   "date": "2026-04-23",
+   "commits": 0
+  },
+  {
+   "date": "2026-04-24",
+   "commits": 9
+  },
+  {
+   "date": "2026-04-25",
+   "commits": 0
+  },
+  {
+   "date": "2026-04-26",
+   "commits": 6
+  },
+  {
+   "date": "2026-04-27",
+   "commits": 5
+  },
+  {
+   "date": "2026-04-28",
+   "commits": 6
+  },
+  {
+   "date": "2026-04-29",
+   "commits": 0
+  },
+  {
+   "date": "2026-04-30",
+   "commits": 2
+  },
+  {
+   "date": "2026-05-01",
+   "commits": 3
+  },
+  {
+   "date": "2026-05-02",
+   "commits": 0
+  },
+  {
+   "date": "2026-05-03",
+   "commits": 0
+  },
+  {
+   "date": "2026-05-04",
+   "commits": 2
+  },
+  {
+   "date": "2026-05-05",
+   "commits": 8
+  },
+  {
+   "date": "2026-05-06",
+   "commits": 1
+  },
+  {
+   "date": "2026-05-07",
+   "commits": 0
+  },
+  {
+   "date": "2026-05-08",
+   "commits": 4
+  },
+  {
+   "date": "2026-05-09",
+   "commits": 3
+  },
+  {
+   "date": "2026-05-10",
+   "commits": 3
+  },
+  {
+   "date": "2026-05-11",
+   "commits": 0
+  },
+  {
+   "date": "2026-05-12",
+   "commits": 3
+  },
+  {
+   "date": "2026-05-13",
+   "commits": 1
+  },
+  {
+   "date": "2026-05-14",
+   "commits": 1
+  },
+  {
+   "date": "2026-05-15",
+   "commits": 0
+  },
+  {
+   "date": "2026-05-16",
+   "commits": 0
+  },
+  {
+   "date": "2026-05-17",
+   "commits": 0
+  },
+  {
+   "date": "2026-05-18",
+   "commits": 4
+  },
+  {
+   "date": "2026-05-19",
+   "commits": 8
+  },
+  {
+   "date": "2026-05-20",
+   "commits": 1
+  },
+  {
+   "date": "2026-05-21",
+   "commits": 10
+  },
+  {
+   "date": "2026-05-22",
+   "commits": 1
+  },
+  {
+   "date": "2026-05-23",
+   "commits": 2
+  },
+  {
+   "date": "2026-05-24",
+   "commits": 2
+  },
+  {
+   "date": "2026-05-25",
+   "commits": 0
+  },
+  {
+   "date": "2026-05-26",
+   "commits": 1
+  },
+  {
+   "date": "2026-05-27",
+   "commits": 0
+  },
+  {
+   "date": "2026-05-28",
+   "commits": 2
+  },
+  {
+   "date": "2026-05-29",
+   "commits": 0
+  },
+  {
+   "date": "2026-05-30",
+   "commits": 0
+  },
+  {
+   "date": "2026-05-31",
+   "commits": 0
+  },
+  {
+   "date": "2026-06-01",
+   "commits": 0
+  },
+  {
+   "date": "2026-06-02",
+   "commits": 0
+  },
+  {
+   "date": "2026-06-03",
+   "commits": 1
+  },
+  {
+   "date": "2026-06-04",
+   "commits": 1
+  },
+  {
+   "date": "2026-06-05",
+   "commits": 1
+  },
+  {
+   "date": "2026-06-06",
+   "commits": 0
+  },
+  {
+   "date": "2026-06-07",
+   "commits": 3
+  },
+  {
+   "date": "2026-06-08",
+   "commits": 2
+  },
+  {
+   "date": "2026-06-09",
+   "commits": 5
+  },
+  {
+   "date": "2026-06-10",
+   "commits": 2
+  },
+  {
+   "date": "2026-06-11",
+   "commits": 1
+  },
+  {
+   "date": "2026-06-12",
+   "commits": 0
+  },
+  {
+   "date": "2026-06-13",
+   "commits": 0
+  },
+  {
+   "date": "2026-06-14",
+   "commits": 0
+  },
+  {
+   "date": "2026-06-15",
+   "commits": 1
+  },
+  {
+   "date": "2026-06-16",
+   "commits": 3
+  },
+  {
+   "date": "2026-06-17",
+   "commits": 0
+  },
+  {
+   "date": "2026-06-18",
+   "commits": 2
+  },
+  {
+   "date": "2026-06-19",
+   "commits": 3
+  },
+  {
+   "date": "2026-06-20",
+   "commits": 3
+  },
+  {
+   "date": "2026-06-21",
+   "commits": 0
+  },
+  {
+   "date": "2026-06-22",
+   "commits": 0
+  },
+  {
+   "date": "2026-06-23",
+   "commits": 2
+  },
+  {
+   "date": "2026-06-24",
+   "commits": 6
+  },
+  {
+   "date": "2026-06-25",
+   "commits": 3
+  },
+  {
+   "date": "2026-06-26",
+   "commits": 0
+  },
+  {
+   "date": "2026-06-27",
+   "commits": 2
+  },
+  {
+   "date": "2026-06-28",
+   "commits": 10
+  },
+  {
+   "date": "2026-06-29",
+   "commits": 2
+  },
+  {
+   "date": "2026-06-30",
+   "commits": 0
+  },
+  {
+   "date": "2026-07-01",
+   "commits": 1
+  },
+  {
+   "date": "2026-07-02",
+   "commits": 1
+  },
+  {
+   "date": "2026-07-03",
+   "commits": 1
+  },
+  {
+   "date": "2026-07-04",
+   "commits": 6
+  },
+  {
+   "date": "2026-07-05",
+   "commits": 1
+  },
+  {
+   "date": "2026-07-06",
+   "commits": 2
+  },
+  {
+   "date": "2026-07-07",
+   "commits": 8
+  },
+  {
+   "date": "2026-07-08",
+   "commits": 1
+  },
+  {
+   "date": "2026-07-09",
+   "commits": 1
+  },
+  {
+   "date": "2026-07-10",
+   "commits": 3
+  },
+  {
+   "date": "2026-07-11",
+   "commits": 0
+  },
+  {
+   "date": "2026-07-12",
+   "commits": 0
+  },
+  {
+   "date": "2026-07-13",
+   "commits": 0
+  },
+  {
+   "date": "2026-07-14",
+   "commits": 0
+  },
+  {
+   "date": "2026-07-15",
+   "commits": 1
+  },
+  {
+   "date": "2026-07-16",
+   "commits": 0
+  },
+  {
+   "date": "2026-07-17",
+   "commits": 0
+  },
+  {
+   "date": "2026-07-18",
+   "commits": 1
+  },
+  {
+   "date": "2026-07-19",
+   "commits": 0
+  },
+  {
+   "date": "2026-07-20",
+   "commits": 2
+  },
+  {
+   "date": "2026-07-21",
+   "commits": 8
+  },
+  {
+   "date": "2026-07-22",
+   "commits": 2
+  },
+  {
+   "date": "2026-07-23",
+   "commits": 2
+  },
+  {
+   "date": "2026-07-24",
+   "commits": 0
+  },
+  {
+   "date": "2026-07-25",
+   "commits": 2
+  },
+  {
+   "date": "2026-07-26",
+   "commits": 0
+  },
+  {
+   "date": "2026-07-27",
+   "commits": 0
+  },
+  {
+   "date": "2026-07-28",
+   "commits": 6
+  },
+  {
+   "date": "2026-07-29",
+   "commits": 10
+  },
+  {
+   "date": "2026-07-30",
+   "commits": 1
+  },
+  {
+   "date": "2026-07-31",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-01",
+   "commits": 1
+  },
+  {
+   "date": "2026-08-02",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-03",
+   "commits": 1
+  },
+  {
+   "date": "2026-08-04",
+   "commits": 9
+  },
+  {
+   "date": "2026-08-05",
+   "commits": 1
+  },
+  {
+   "date": "2026-08-06",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-07",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-08",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-09",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-10",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-11",
+   "commits": 4
+  },
+  {
+   "date": "2026-08-12",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-13",
+   "commits": 2
+  },
+  {
+   "date": "2026-08-14",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-15",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-16",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-17",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-18",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-19",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-20",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-21",
+   "commits": 2
+  },
+  {
+   "date": "2026-08-22",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-23",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-24",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-25",
+   "commits": 5
+  },
+  {
+   "date": "2026-08-26",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-27",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-28",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-29",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-30",
+   "commits": 0
+  },
+  {
+   "date": "2026-08-31",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-01",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-02",
+   "commits": 2
+  },
+  {
+   "date": "2026-09-03",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-04",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-05",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-06",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-07",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-08",
+   "commits": 4
+  },
+  {
+   "date": "2026-09-09",
+   "commits": 2
+  },
+  {
+   "date": "2026-09-10",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-11",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-12",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-13",
+   "commits": 3
+  },
+  {
+   "date": "2026-09-14",
+   "commits": 3
+  },
+  {
+   "date": "2026-09-15",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-16",
+   "commits": 3
+  },
+  {
+   "date": "2026-09-17",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-18",
+   "commits": 2
+  },
+  {
+   "date": "2026-09-19",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-20",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-21",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-22",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-23",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-24",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-25",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-26",
+   "commits": 2
+  },
+  {
+   "date": "2026-09-27",
+   "commits": 0
+  },
+  {
+   "date": "2026-09-28",
+   "commits": 1
+  },
+  {
+   "date": "2026-09-29",
+   "commits": 1
+  },
+  {
+   "date": "2026-09-30",
+   "commits": 0
+  },
+  {
+   "date": "2026-10-01",
+   "commits": 1
+  },
+  {
+   "date": "2026-10-02",
+   "commits": 0
+  },
+  {
+   "date": "2026-10-03",
+   "commits": 1
+  },
+  {
+   "date": "2026-10-04",
+   "commits": 0
+  },
+  {
+   "date": "2026-10-05",
+   "commits": 0
+  },
+  {
+   "date": "2026-10-06",
+   "commits": 0
+  },
+  {
+   "date": "2026-10-07",
+   "commits": 1
+  },
+  {
+   "date": "2026-10-08",
+   "commits": 6
+  },
+  {
+   "date": "2026-10-09",
+   "commits": 1
+  },
+  {
+   "date": "2026-10-10",
+   "commits": 0
+  },
+  {
+   "date": "2026-10-11",
+   "commits": 10
+  },
+  {
+   "date": "2026-10-12",
+   "commits": 0
+  },
+  {
+   "date": "2026-10-13",
+   "commits": 0
+  },
+  {
+   "date": "2026-10-14",
+   "commits": 1
+  },
+  {
+   "date": "2026-10-15",
+   "commits": 2
+  },
+  {
+   "date": "2026-10-16",
+   "commits": 0
+  },
+  {
+   "date": "2026-10-17",
+   "commits": 0
+  },
+  {
+   "date": "2026-10-18",
+   "commits": 0
+  },
+  {
+   "date": "2026-10-19",
+   "commits": 0
+  },
+  {
+   "date": "2026-10-20",
+   "commits": 0
+  },
+  {
+   "date": "2026-10-21",
+   "commits": 0
+  },
+  {
+   "date": "2026-10-22",
+   "commits": 0
+  },
+  {
+   "date": "2026-10-23",
+   "commits": 0
+  },
+  {
+   "date": "2026-10-24",
+   "commits": 0
+  },
+  {
+   "date": "2026-10-25",
+   "commits": 0
+  },
+  {
+   "date": "2026-10-26",
+   "commits": 8
+  },
+  {
+   "date": "2026-10-27",
+   "commits": 3
+  },
+  {
+   "date": "2026-10-28",
+   "commits": 2
+  },
+  {
+   "date": "2026-10-29",
+   "commits": 0
+  },
+  {
+   "date": "2026-10-30",
+   "commits": 1
+  },
+  {
+   "date": "2026-10-31",
+   "commits": 2
+  },
+  {
+   "date": "2026-11-01",
+   "commits": 4
+  },
+  {
+   "date": "2026-11-02",
+   "commits": 1
+  },
+  {
+   "date": "2026-11-03",
+   "commits": 1
+  },
+  {
+   "date": "2026-11-04",
+   "commits": 1
+  },
+  {
+   "date": "2026-11-05",
+   "commits": 11
+  },
+  {
+   "date": "2026-11-06",
+   "commits": 4
+  },
+  {
+   "date": "2026-11-07",
+   "commits": 28
+  },
+  {
+   "date": "2026-11-08",
+   "commits": 1
+  },
+  {
+   "date": "2026-11-09",
+   "commits": 1
+  },
+  {
+   "date": "2026-11-10",
+   "commits": 7
+  },
+  {
+   "date": "2026-11-11",
+   "commits": 4
+  },
+  {
+   "date": "2026-11-12",
+   "commits": 1
+  },
+  {
+   "date": "2026-11-13",
+   "commits": 0
+  },
+  {
+   "date": "2026-11-14",
+   "commits": 1
+  },
+  {
+   "date": "2026-11-15",
+   "commits": 0
+  },
+  {
+   "date": "2026-11-16",
+   "commits": 6
+  },
+  {
+   "date": "2026-11-17",
+   "commits": 20
+  },
+  {
+   "date": "2026-11-18",
+   "commits": 5
+  },
+  {
+   "date": "2026-11-19",
+   "commits": 10
+  },
+  {
+   "date": "2026-11-20",
+   "commits": 0
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2025-12",
+   "commits": 18,
+   "linesAdded": 5641
+  },
+  {
+   "month": "2026-01",
+   "commits": 51,
+   "linesAdded": 30993
+  },
+  {
+   "month": "2026-02",
+   "commits": 91,
+   "linesAdded": 17065
+  },
+  {
+   "month": "2026-03",
+   "commits": 26,
+   "linesAdded": 41210
+  },
+  {
+   "month": "2026-04",
+   "commits": 60,
+   "linesAdded": 44123
+  },
+  {
+   "month": "2026-05",
+   "commits": 60,
+   "linesAdded": 27604
+  },
+  {
+   "month": "2026-06",
+   "commits": 53,
+   "linesAdded": 18297
+  },
+  {
+   "month": "2026-07",
+   "commits": 60,
+   "linesAdded": 13768
+  },
+  {
+   "month": "2026-08",
+   "commits": 25,
+   "linesAdded": 10433
+  },
+  {
+   "month": "2026-09",
+   "commits": 23,
+   "linesAdded": 20981
+  },
+  {
+   "month": "2026-10",
+   "commits": 39,
+   "linesAdded": 18547
+  },
+  {
+   "month": "2026-11",
+   "commits": 106,
+   "linesAdded": 125959
+  }
+ ],
+ "languages": [
+  {
+   "name": "TypeScript",
+   "lines": 120249
+  },
+  {
+   "name": "Python",
+   "lines": 86635
+  },
+  {
+   "name": "Go",
+   "lines": 69637
+  },
+  {
+   "name": "JavaScript",
+   "lines": 49364
+  },
+  {
+   "name": "CSS",
+   "lines": 25113
+  },
+  {
+   "name": "HTML",
+   "lines": 8563
+  },
+  {
+   "name": "Shell",
+   "lines": 7003
+  },
+  {
+   "name": "SQL",
+   "lines": 3727
+  },
+  {
+   "name": "YAML",
+   "lines": 3100
+  }
+ ],
+ "repos": [
+  {
+   "id": "saral-overhaul-backend",
+   "name": "SARAL overhaul \u00b7 backend",
+   "group": "SARAL",
+   "commits": 137,
+   "linesAdded": 68237,
+   "linesRemoved": 17246,
+   "docsAdded": 7606,
+   "importedLines": 0,
+   "activeDays": 68,
+   "first": "2026-04-11",
+   "last": "2026-11-19",
+   "branchOnlyCommits": 14,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    19,
+    21,
+    5,
+    27,
+    7,
+    10,
+    25,
+    23
+   ],
+   "share": {
+    "mine": 123,
+    "total": 388,
+    "pct": 31.7,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "aipmu-command-centre",
+   "name": "AI-PMU Command Centre",
+   "group": "AI-PMU",
+   "commits": 24,
+   "linesAdded": 64242,
+   "linesRemoved": 895,
+   "docsAdded": 603,
+   "importedLines": 0,
+   "activeDays": 2,
+   "first": "2026-11-07",
+   "last": "2026-11-10",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    24
+   ],
+   "share": {
+    "mine": 24,
+    "total": 24,
+    "pct": 100.0,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "saral-analytics",
+   "name": "SARAL Analytics",
+   "group": "SARAL",
+   "commits": 112,
+   "linesAdded": 47671,
+   "linesRemoved": 8963,
+   "docsAdded": 1548,
+   "importedLines": 0,
+   "activeDays": 32,
+   "first": "2026-01-21",
+   "last": "2026-11-19",
+   "branchOnlyCommits": 1,
+   "monthly": [
+    0,
+    15,
+    51,
+    0,
+    8,
+    1,
+    3,
+    7,
+    0,
+    0,
+    4,
+    23
+   ],
+   "share": {
+    "mine": 111,
+    "total": 122,
+    "pct": 91.0,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "pragyan_v2",
+   "name": "Pragyan v2",
+   "group": "Pragyan",
+   "commits": 19,
+   "linesAdded": 45713,
+   "linesRemoved": 1129,
+   "docsAdded": 1583,
+   "importedLines": 0,
+   "activeDays": 14,
+   "first": "2026-03-17",
+   "last": "2026-08-21",
+   "branchOnlyCommits": 13,
+   "monthly": [
+    0,
+    0,
+    0,
+    6,
+    2,
+    3,
+    1,
+    4,
+    3,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 6,
+    "total": 16,
+    "pct": 37.5,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "anumapi-baseline",
+   "name": "AnumAPI",
+   "group": "AnumAPI",
+   "commits": 49,
+   "linesAdded": 42014,
+   "linesRemoved": 7250,
+   "docsAdded": 12468,
+   "importedLines": 0,
+   "activeDays": 22,
+   "first": "2026-05-19",
+   "last": "2026-11-11",
+   "branchOnlyCommits": 2,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    12,
+    17,
+    0,
+    6,
+    0,
+    0,
+    14
+   ],
+   "share": {
+    "mine": 47,
+    "total": 104,
+    "pct": 45.2,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "saral-overhaul-frontend",
+   "name": "SARAL overhaul \u00b7 frontend",
+   "group": "SARAL",
+   "commits": 81,
+   "linesAdded": 29715,
+   "linesRemoved": 8644,
+   "docsAdded": 26,
+   "importedLines": 0,
+   "activeDays": 42,
+   "first": "2026-04-15",
+   "last": "2026-11-19",
+   "branchOnlyCommits": 9,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    10,
+    21,
+    2,
+    13,
+    0,
+    13,
+    7,
+    15
+   ],
+   "share": {
+    "mine": 72,
+    "total": 396,
+    "pct": 18.2,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "aireviewassist",
+   "name": "AI Review Assist",
+   "group": "Pragyan",
+   "commits": 12,
+   "linesAdded": 25504,
+   "linesRemoved": 4679,
+   "docsAdded": 903,
+   "importedLines": 0,
+   "activeDays": 8,
+   "first": "2026-01-11",
+   "last": "2026-03-07",
+   "branchOnlyCommits": 4,
+   "monthly": [
+    0,
+    10,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 8,
+    "total": 21,
+    "pct": 38.1,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "SARAL-Dev-BackEnd",
+   "name": "SARAL (legacy) \u00b7 backend",
+   "group": "SARAL",
+   "commits": 47,
+   "linesAdded": 14716,
+   "linesRemoved": 3003,
+   "docsAdded": 559,
+   "importedLines": 0,
+   "activeDays": 25,
+   "first": "2026-01-09",
+   "last": "2026-03-23",
+   "branchOnlyCommits": 42,
+   "monthly": [
+    0,
+    18,
+    26,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 5,
+    "total": 25,
+    "pct": 20.0,
+    "basis": "team",
+    "note": "42 more of my commits are on feature branches"
+   }
+  },
+  {
+   "id": "proposal-intake-grader",
+   "name": "Proposal-intake grader",
+   "group": "AI-PMU",
+   "commits": 1,
+   "linesAdded": 6188,
+   "linesRemoved": 0,
+   "docsAdded": 463,
+   "importedLines": 0,
+   "activeDays": 1,
+   "first": "2026-11-16",
+   "last": "2026-11-16",
+   "branchOnlyCommits": 1,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "share": {
+    "mine": 1,
+    "total": 1,
+    "pct": 100.0,
+    "basis": "solo",
+    "note": "Solo repository"
+   }
+  },
+  {
+   "id": "paper2media",
+   "name": "paper2media",
+   "group": "SARAL",
+   "commits": 15,
+   "linesAdded": 5764,
+   "linesRemoved": 2357,
+   "docsAdded": 9,
+   "importedLines": 0,
+   "activeDays": 7,
+   "first": "2025-12-19",
+   "last": "2026-01-04",
+   "branchOnlyCommits": 15,
+   "monthly": [
+    11,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 0,
+    "total": 26,
+    "pct": null,
+    "basis": "branches",
+    "note": "All 15 of my commits are on feature branches, so the default branch shows 0"
+   }
+  },
+  {
+   "id": "anrf-1min-explainer",
+   "name": "ANRF 1-min explainer (prototype)",
+   "group": "SARAL",
+   "commits": 5,
+   "linesAdded": 3552,
+   "linesRemoved": 61,
+   "docsAdded": 4596,
+   "importedLines": 0,
+   "activeDays": 2,
+   "first": "2026-07-04",
+   "last": "2026-07-10",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 5,
+    "total": 5,
+    "pct": 100.0,
+    "basis": "solo",
+    "note": "Solo repository"
+   }
+  },
+  {
+   "id": "SARALDocling",
+   "name": "SARALDocling",
+   "group": "SARAL",
+   "commits": 8,
+   "linesAdded": 3376,
+   "linesRemoved": 233,
+   "docsAdded": 1481,
+   "importedLines": 0,
+   "activeDays": 5,
+   "first": "2026-03-23",
+   "last": "2026-07-29",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    3,
+    4,
+    0,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 8,
+    "total": 9,
+    "pct": 88.9,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "cherrysoda",
+   "name": "cherrysoda (research)",
+   "group": "Other teams",
+   "commits": 2,
+   "linesAdded": 2911,
+   "linesRemoved": 0,
+   "docsAdded": 48,
+   "importedLines": 0,
+   "activeDays": 2,
+   "first": "2026-10-01",
+   "last": "2026-10-31",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "share": {
+    "mine": 2,
+    "total": 45,
+    "pct": 4.4,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "saral-extension",
+   "name": "SARAL extension",
+   "group": "SARAL",
+   "commits": 1,
+   "linesAdded": 2567,
+   "linesRemoved": 0,
+   "docsAdded": 0,
+   "importedLines": 0,
+   "activeDays": 1,
+   "first": "2026-05-08",
+   "last": "2026-05-08",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 1,
+    "total": 6,
+    "pct": 16.7,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "SARAl-Dev-FrontEnd",
+   "name": "SARAL (legacy) \u00b7 frontend",
+   "group": "SARAL",
+   "commits": 14,
+   "linesAdded": 2502,
+   "linesRemoved": 996,
+   "docsAdded": 1,
+   "importedLines": 0,
+   "activeDays": 9,
+   "first": "2026-01-09",
+   "last": "2026-03-11",
+   "branchOnlyCommits": 13,
+   "monthly": [
+    0,
+    2,
+    10,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 1,
+    "total": 10,
+    "pct": 10.0,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "SARAL-go",
+   "name": "SARAL poster service (Go)",
+   "group": "SARAL",
+   "commits": 6,
+   "linesAdded": 2482,
+   "linesRemoved": 209,
+   "docsAdded": 42,
+   "importedLines": 0,
+   "activeDays": 5,
+   "first": "2026-02-07",
+   "last": "2026-04-21",
+   "branchOnlyCommits": 4,
+   "monthly": [
+    0,
+    0,
+    2,
+    1,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 2,
+    "total": 2,
+    "pct": 100.0,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "saral-backend-v2",
+   "name": "SARAL v2 \u00b7 backend",
+   "group": "SARAL",
+   "commits": 12,
+   "linesAdded": 1428,
+   "linesRemoved": 440,
+   "docsAdded": 189,
+   "importedLines": 24928,
+   "activeDays": 6,
+   "first": "2026-03-25",
+   "last": "2026-04-28",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 12,
+    "total": 18,
+    "pct": 66.7,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "portfolio",
+   "name": "Portfolio",
+   "group": "Personal",
+   "commits": 10,
+   "linesAdded": 1414,
+   "linesRemoved": 153,
+   "docsAdded": 535,
+   "importedLines": 0,
+   "activeDays": 4,
+   "first": "2025-12-02",
+   "last": "2026-08-03",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    6,
+    1,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 10,
+    "total": 10,
+    "pct": 100.0,
+    "basis": "solo",
+    "note": "Solo repository"
+   }
+  },
+  {
+   "id": "saral-frontend-v2",
+   "name": "SARAL v2 \u00b7 frontend",
+   "group": "SARAL",
+   "commits": 10,
+   "linesAdded": 931,
+   "linesRemoved": 287,
+   "docsAdded": 0,
+   "importedLines": 18216,
+   "activeDays": 5,
+   "first": "2026-03-25",
+   "last": "2026-04-26",
+   "branchOnlyCommits": 1,
+   "monthly": [
+    0,
+    0,
+    0,
+    3,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 9,
+    "total": 17,
+    "pct": 52.9,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "sarvam-audio-test",
+   "name": "Sarvam audio test",
+   "group": "Personal",
+   "commits": 3,
+   "linesAdded": 923,
+   "linesRemoved": 68,
+   "docsAdded": 76,
+   "importedLines": 0,
+   "activeDays": 3,
+   "first": "2026-02-05",
+   "last": "2026-05-14",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 3,
+    "total": 3,
+    "pct": 100.0,
+    "basis": "solo",
+    "note": "Solo repository"
+   }
+  },
+  {
+   "id": "blog-intereactive-elements",
+   "name": "Blog interactive elements",
+   "group": "Personal",
+   "commits": 3,
+   "linesAdded": 742,
+   "linesRemoved": 0,
+   "docsAdded": 1,
+   "importedLines": 0,
+   "activeDays": 1,
+   "first": "2026-04-28",
+   "last": "2026-04-28",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 3,
+    "total": 3,
+    "pct": 100.0,
+    "basis": "solo",
+    "note": "Solo repository"
+   }
+  },
+  {
+   "id": "saral-counter-1",
+   "name": "saral-counter",
+   "group": "SARAL",
+   "commits": 1,
+   "linesAdded": 698,
+   "linesRemoved": 0,
+   "docsAdded": 239,
+   "importedLines": 0,
+   "activeDays": 1,
+   "first": "2026-01-21",
+   "last": "2026-01-21",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 1,
+    "total": 1,
+    "pct": 100.0,
+    "basis": "solo",
+    "note": "Solo repository"
+   }
+  },
+  {
+   "id": "crumbs",
+   "name": "crumbs",
+   "group": "Other teams",
+   "commits": 7,
+   "linesAdded": 648,
+   "linesRemoved": 1,
+   "docsAdded": 0,
+   "importedLines": 0,
+   "activeDays": 1,
+   "first": "2026-08-04",
+   "last": "2026-08-04",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 7,
+    "total": 936,
+    "pct": 0.7,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "assignment-1-proposal-intake",
+   "name": "Proposal-intake assignment",
+   "group": "AI-PMU",
+   "commits": 3,
+   "linesAdded": 525,
+   "linesRemoved": 0,
+   "docsAdded": 319,
+   "importedLines": 0,
+   "activeDays": 1,
+   "first": "2026-11-16",
+   "last": "2026-11-16",
+   "branchOnlyCommits": 1,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3
+   ],
+   "share": {
+    "mine": 3,
+    "total": 3,
+    "pct": 100.0,
+    "basis": "solo",
+    "note": "Solo repository"
+   }
+  },
+  {
+   "id": "Scrutiny-agent-arg",
+   "name": "Scrutiny agent",
+   "group": "AI-PMU",
+   "commits": 1,
+   "linesAdded": 157,
+   "linesRemoved": 0,
+   "docsAdded": 6,
+   "importedLines": 0,
+   "activeDays": 1,
+   "first": "2026-10-27",
+   "last": "2026-10-27",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "share": {
+    "mine": 1,
+    "total": 7,
+    "pct": 14.3,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "queryflow-backend",
+   "name": "QueryFlow",
+   "group": "Personal",
+   "commits": 1,
+   "linesAdded": 1,
+   "linesRemoved": 1,
+   "docsAdded": 419,
+   "importedLines": 0,
+   "activeDays": 1,
+   "first": "2025-12-21",
+   "last": "2025-12-21",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 1,
+    "total": 1,
+    "pct": 100.0,
+    "basis": "solo",
+    "note": "Solo repository"
+   }
+  },
+  {
+   "id": "arkagme",
+   "name": "GitHub profile",
+   "group": "Personal",
+   "commits": 3,
+   "linesAdded": 0,
+   "linesRemoved": 0,
+   "docsAdded": 4,
+   "importedLines": 0,
+   "activeDays": 1,
+   "first": "2026-11-18",
+   "last": "2026-11-18",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3
+   ],
+   "share": {
+    "mine": 3,
+    "total": 3,
+    "pct": 100.0,
+    "basis": "solo",
+    "note": "Solo repository"
+   }
+  },
+  {
+   "id": "anrf-impact-dashboard",
+   "name": "ANRF impact dashboard",
+   "group": "AI-PMU",
+   "commits": 1,
+   "linesAdded": 0,
+   "linesRemoved": 0,
+   "docsAdded": 1,
+   "importedLines": 0,
+   "activeDays": 1,
+   "first": "2026-08-11",
+   "last": "2026-08-11",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 1,
+    "total": 46,
+    "pct": 2.2,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "SARAL",
+   "name": "SARAL (open source)",
+   "group": "SARAL",
+   "commits": 11,
+   "linesAdded": 0,
+   "linesRemoved": 0,
+   "docsAdded": 0,
+   "importedLines": 81694,
+   "activeDays": 4,
+   "first": "2026-03-26",
+   "last": "2026-06-29",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    9,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 11,
+    "total": 24,
+    "pct": 45.8,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "saral-opensource-monorepo",
+   "name": "SARAL OSS monorepo",
+   "group": "SARAL",
+   "commits": 13,
+   "linesAdded": 0,
+   "linesRemoved": 0,
+   "docsAdded": 0,
+   "importedLines": 47719,
+   "activeDays": 7,
+   "first": "2026-06-04",
+   "last": "2026-06-28",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    13,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "share": {
+    "mine": 13,
+    "total": 24,
+    "pct": 54.2,
+    "basis": "team",
+    "note": null
+   }
+  }
+ ],
+ "teamShare": [
+  {
+   "repo": "aipmu-command-centre",
+   "name": "AI-PMU Command Centre",
+   "total": 24,
+   "contributors": [
+    {
+     "login": "arkagme",
+     "commits": 24,
+     "isMe": true
+    }
+   ],
+   "mine": 24,
+   "pct": 100.0
+  },
+  {
+   "repo": "SARAL-go",
+   "name": "SARAL poster service (Go)",
+   "total": 2,
+   "contributors": [
+    {
+     "login": "arkagme",
+     "commits": 2,
+     "isMe": true
+    }
+   ],
+   "mine": 2,
+   "pct": 100.0
+  },
+  {
+   "repo": "saral-analytics",
+   "name": "SARAL Analytics",
+   "total": 122,
+   "contributors": [
+    {
+     "login": "arkagme",
+     "commits": 111,
+     "isMe": true
+    },
+    {
+     "login": "sahas-01",
+     "commits": 9,
+     "isMe": false
+    },
+    {
+     "login": "prem-kumar-sharma",
+     "commits": 2,
+     "isMe": false
+    }
+   ],
+   "mine": 111,
+   "pct": 91.0
+  },
+  {
+   "repo": "SARALDocling",
+   "name": "SARALDocling",
+   "total": 9,
+   "contributors": [
+    {
+     "login": "arkagme",
+     "commits": 8,
+     "isMe": true
+    },
+    {
+     "login": "RahulSundar",
+     "commits": 1,
+     "isMe": false
+    }
+   ],
+   "mine": 8,
+   "pct": 88.9
+  },
+  {
+   "repo": "saral-backend-v2",
+   "name": "SARAL v2 \u00b7 backend",
+   "total": 18,
+   "contributors": [
+    {
+     "login": "arkagme",
+     "commits": 12,
+     "isMe": true
+    },
+    {
+     "login": "loadinglit",
+     "commits": 3,
+     "isMe": false
+    },
+    {
+     "login": "sahas-01",
+     "commits": 3,
+     "isMe": false
+    }
+   ],
+   "mine": 12,
+   "pct": 66.7
+  },
+  {
+   "repo": "saral-opensource-monorepo",
+   "name": "SARAL OSS monorepo",
+   "total": 24,
+   "contributors": [
+    {
+     "login": "arkagme",
+     "commits": 13,
+     "isMe": true
+    },
+    {
+     "login": "SIDDHANTCOOKIE",
+     "commits": 7,
+     "isMe": false
+    },
+    {
+     "login": "sahas-01",
+     "commits": 4,
+     "isMe": false
+    }
+   ],
+   "mine": 13,
+   "pct": 54.2
+  },
+  {
+   "repo": "saral-frontend-v2",
+   "name": "SARAL v2 \u00b7 frontend",
+   "total": 17,
+   "contributors": [
+    {
+     "login": "arkagme",
+     "commits": 9,
+     "isMe": true
+    },
+    {
+     "login": "sahas-01",
+     "commits": 6,
+     "isMe": false
+    },
+    {
+     "login": "loadinglit",
+     "commits": 1,
+     "isMe": false
+    },
+    {
+     "login": "SIDDHANTCOOKIE",
+     "commits": 1,
+     "isMe": false
+    }
+   ],
+   "mine": 9,
+   "pct": 52.9
+  },
+  {
+   "repo": "SARAL",
+   "name": "SARAL (open source)",
+   "total": 24,
+   "contributors": [
+    {
+     "login": "arkagme",
+     "commits": 11,
+     "isMe": true
+    },
+    {
+     "login": "RahulSundar",
+     "commits": 8,
+     "isMe": false
+    },
+    {
+     "login": "SIDDHANTCOOKIE",
+     "commits": 3,
+     "isMe": false
+    },
+    {
+     "login": "sahas-01",
+     "commits": 2,
+     "isMe": false
+    }
+   ],
+   "mine": 11,
+   "pct": 45.8
+  },
+  {
+   "repo": "anumapi-baseline",
+   "name": "AnumAPI",
+   "total": 104,
+   "contributors": [
+    {
+     "login": "prem-kumar-sharma",
+     "commits": 57,
+     "isMe": false
+    },
+    {
+     "login": "arkagme",
+     "commits": 47,
+     "isMe": true
+    }
+   ],
+   "mine": 47,
+   "pct": 45.2
+  },
+  {
+   "repo": "aireviewassist",
+   "name": "AI Review Assist",
+   "total": 21,
+   "contributors": [
+    {
+     "login": "samah-s",
+     "commits": 13,
+     "isMe": false
+    },
+    {
+     "login": "arkagme",
+     "commits": 8,
+     "isMe": true
+    }
+   ],
+   "mine": 8,
+   "pct": 38.1
+  },
+  {
+   "repo": "pragyan_v2",
+   "name": "Pragyan v2",
+   "total": 16,
+   "contributors": [
+    {
+     "login": "samah-s",
+     "commits": 10,
+     "isMe": false
+    },
+    {
+     "login": "arkagme",
+     "commits": 6,
+     "isMe": true
+    }
+   ],
+   "mine": 6,
+   "pct": 37.5
+  },
+  {
+   "repo": "saral-overhaul-backend",
+   "name": "SARAL overhaul \u00b7 backend",
+   "total": 388,
+   "contributors": [
+    {
+     "login": "arkagme",
+     "commits": 123,
+     "isMe": true
+    },
+    {
+     "login": "Vanyaa26",
+     "commits": 65,
+     "isMe": false
+    },
+    {
+     "login": "prem-kumar-sharma",
+     "commits": 61,
+     "isMe": false
+    },
+    {
+     "login": "sahas-01",
+     "commits": 60,
+     "isMe": false
+    },
+    {
+     "login": "loadinglit",
+     "commits": 40,
+     "isMe": false
+    },
+    {
+     "login": "SIDDHANTCOOKIE",
+     "commits": 17,
+     "isMe": false
+    },
+    {
+     "login": "claude",
+     "commits": 13,
+     "isMe": false
+    },
+    {
+     "login": "dependabot[bot]",
+     "commits": 6,
+     "isMe": false
+    },
+    {
+     "login": "cursoragent",
+     "commits": 3,
+     "isMe": false
+    }
+   ],
+   "mine": 123,
+   "pct": 31.7
+  },
+  {
+   "repo": "SARAL-Dev-BackEnd",
+   "name": "SARAL (legacy) \u00b7 backend",
+   "total": 25,
+   "contributors": [
+    {
+     "login": "Sairambonu",
+     "commits": 18,
+     "isMe": false
+    },
+    {
+     "login": "arkagme",
+     "commits": 5,
+     "isMe": true
+    },
+    {
+     "login": "tejasag",
+     "commits": 2,
+     "isMe": false
+    }
+   ],
+   "mine": 5,
+   "pct": 20.0
+  },
+  {
+   "repo": "saral-overhaul-frontend",
+   "name": "SARAL overhaul \u00b7 frontend",
+   "total": 396,
+   "contributors": [
+    {
+     "login": "sahas-01",
+     "commits": 113,
+     "isMe": false
+    },
+    {
+     "login": "prem-kumar-sharma",
+     "commits": 75,
+     "isMe": false
+    },
+    {
+     "login": "arkagme",
+     "commits": 72,
+     "isMe": true
+    },
+    {
+     "login": "loadinglit",
+     "commits": 55,
+     "isMe": false
+    },
+    {
+     "login": "Vanyaa26",
+     "commits": 43,
+     "isMe": false
+    },
+    {
+     "login": "claude",
+     "commits": 19,
+     "isMe": false
+    },
+    {
+     "login": "SIDDHANTCOOKIE",
+     "commits": 8,
+     "isMe": false
+    },
+    {
+     "login": "cursoragent",
+     "commits": 4,
+     "isMe": false
+    },
+    {
+     "login": "dependabot[bot]",
+     "commits": 4,
+     "isMe": false
+    },
+    {
+     "login": "tejasag",
+     "commits": 3,
+     "isMe": false
+    }
+   ],
+   "mine": 72,
+   "pct": 18.2
+  },
+  {
+   "repo": "saral-extension",
+   "name": "SARAL extension",
+   "total": 6,
+   "contributors": [
+    {
+     "login": "loadinglit",
+     "commits": 5,
+     "isMe": false
+    },
+    {
+     "login": "arkagme",
+     "commits": 1,
+     "isMe": true
+    }
+   ],
+   "mine": 1,
+   "pct": 16.7
+  },
+  {
+   "repo": "Scrutiny-agent-arg",
+   "name": "Scrutiny agent",
+   "total": 7,
+   "contributors": [
+    {
+     "login": "Vanyaa26",
+     "commits": 6,
+     "isMe": false
+    },
+    {
+     "login": "arkagme",
+     "commits": 1,
+     "isMe": true
+    }
+   ],
+   "mine": 1,
+   "pct": 14.3
+  },
+  {
+   "repo": "SARAl-Dev-FrontEnd",
+   "name": "SARAL (legacy) \u00b7 frontend",
+   "total": 10,
+   "contributors": [
+    {
+     "login": "ndmeghana",
+     "commits": 8,
+     "isMe": false
+    },
+    {
+     "login": "arkagme",
+     "commits": 1,
+     "isMe": true
+    },
+    {
+     "login": "Sairambonu",
+     "commits": 1,
+     "isMe": false
+    }
+   ],
+   "mine": 1,
+   "pct": 10.0
+  },
+  {
+   "repo": "cherrysoda",
+   "name": "cherrysoda (research)",
+   "total": 45,
+   "contributors": [
+    {
+     "login": "sri-harini-m",
+     "commits": 29,
+     "isMe": false
+    },
+    {
+     "login": "rtarun1",
+     "commits": 7,
+     "isMe": false
+    },
+    {
+     "login": "aadith-warrier",
+     "commits": 7,
+     "isMe": false
+    },
+    {
+     "login": "arkagme",
+     "commits": 2,
+     "isMe": true
+    }
+   ],
+   "mine": 2,
+   "pct": 4.4
+  },
+  {
+   "repo": "anrf-impact-dashboard",
+   "name": "ANRF impact dashboard",
+   "total": 46,
+   "contributors": [
+    {
+     "login": "loadinglit",
+     "commits": 45,
+     "isMe": false
+    },
+    {
+     "login": "arkagme",
+     "commits": 1,
+     "isMe": true
+    }
+   ],
+   "mine": 1,
+   "pct": 2.2
+  },
+  {
+   "repo": "crumbs",
+   "name": "crumbs",
+   "total": 936,
+   "contributors": [
+    {
+     "login": "fredicious",
+     "commits": 397,
+     "isMe": false
+    },
+    {
+     "login": "claude",
+     "commits": 374,
+     "isMe": false
+    },
+    {
+     "login": "github-actions[bot]",
+     "commits": 150,
+     "isMe": false
+    },
+    {
+     "login": "arkagme",
+     "commits": 7,
+     "isMe": true
+    },
+    {
+     "login": "rledisez",
+     "commits": 6,
+     "isMe": false
+    },
+    {
+     "login": "codex",
+     "commits": 2,
+     "isMe": false
+    }
+   ],
+   "mine": 7,
+   "pct": 0.7
+  }
+ ],
+ "security": [
+  {
+   "id": "SARAL-001",
+   "title": "Admin UIDs now need a service token"
+  },
+  {
+   "id": "SARAL-002",
+   "title": "Closed in full, with the issues reported by Sharda University"
+  },
+  {
+   "id": "SARAL-005",
+   "title": "Fixed together with SARAL-008"
+  },
+  {
+   "id": "SARAL-006",
+   "title": "Storyboard pipeline (one of a high + critical pair)"
+  },
+  {
+   "id": "SARAL-007",
+   "title": "Screenshot-claim findings, fixed in full"
+  },
+  {
+   "id": "SARAL-008",
+   "title": "Script image paths ownership-checked in gateway and worker"
+  },
+  {
+   "id": "SARAL-011",
+   "title": "Redis stream caps, XDEL after XACK, encrypted job payloads"
+  },
+  {
+   "id": "SARAL-013",
+   "title": "ANRF compositor (one of a high + critical pair)"
+  },
+  {
+   "id": "SARAL-020",
+   "title": "Fixed in full alongside SARAL-007"
+  },
+  {
+   "id": "SARAL-021",
+   "title": "Session revocation for revoked or disabled users"
+  },
+  {
+   "id": "SARAL-027",
+   "title": "XSS in social share"
+  },
+  {
+   "id": "SARAL-028",
+   "title": "OAuth state bound to the user"
+  },
+  {
+   "id": "SARAL-029",
+   "title": "Internal errors hidden behind request IDs"
+  },
+  {
+   "id": "SARAL-030",
+   "title": "Public ANRF routes restricted"
+  },
+  {
+   "id": "SARAL-031",
+   "title": "Worker path guard"
+  },
+  {
+   "id": "SARAL-033",
+   "title": "No double-paid jobs: heartbeats and webhook dedup"
+  },
+  {
+   "id": "SARAL-034",
+   "title": "Auth, escaping and rate-limit feedback"
+  },
+  {
+   "id": "SARAL-041",
+   "title": "Auth enumeration closed"
+  },
+  {
+   "id": "SARAL-042",
+   "title": "Google IdP token encoded"
+  },
+  {
+   "id": "SARAL-043",
+   "title": "Deleted runs blocked"
+  },
+  {
+   "id": "SARAL-044",
+   "title": "CORS allow-list, X-User-ID local only"
+  },
+  {
+   "id": "SARAL-045",
+   "title": "Backfill admin-only"
+  },
+  {
+   "id": "SARAL-058",
+   "title": "Trusted proxies at the HTTP edge"
+  }
+ ],
+ "milestones": [
+  {
+   "date": "2025-12-19",
+   "group": "SARAL",
+   "title": "Reel customisation shipped in paper2media"
+  },
+  {
+   "date": "2026-01-09",
+   "group": "SARAL",
+   "title": "Reel + podcast for arXiv and LaTeX input"
+  },
+  {
+   "date": "2026-01-11",
+   "group": "Pragyan",
+   "title": "AI Review Assist moved from Flask to FastAPI"
+  },
+  {
+   "date": "2026-01-21",
+   "group": "SARAL",
+   "title": "SARAL Analytics dashboard started"
+  },
+  {
+   "date": "2026-01-28",
+   "group": "SARAL",
+   "title": "GPU workers and Redis queues on the legacy backend"
+  },
+  {
+   "date": "2026-02-19",
+   "group": "SARAL",
+   "title": "Prometheus, Grafana and Firestore analytics"
+  },
+  {
+   "date": "2026-03-17",
+   "group": "Pragyan",
+   "title": "Pragyan v2 backend and frontend"
+  },
+  {
+   "date": "2026-03-23",
+   "group": "SARAL",
+   "title": "SARALDocling library"
+  },
+  {
+   "date": "2026-03-26",
+   "group": "SARAL",
+   "title": "First open-source release of SARAL"
+  },
+  {
+   "date": "2026-04-12",
+   "group": "SARAL",
+   "title": "First commit of the Go gateway + microservices overhaul"
+  },
+  {
+   "date": "2026-04-27",
+   "group": "SARAL",
+   "title": "Business brief and podcast pipelines"
+  },
+  {
+   "date": "2026-05-05",
+   "group": "SARAL",
+   "title": "arXiv, patents, retry and session state; PWA"
+  },
+  {
+   "date": "2026-05-09",
+   "group": "SARAL",
+   "title": "ffmpeg render cut from 30s to 4s"
+  },
+  {
+   "date": "2026-05-19",
+   "group": "AnumAPI",
+   "title": "AnumAPI first version, search orchestrator"
+  },
+  {
+   "date": "2026-05-23",
+   "group": "SARAL",
+   "title": "20 Indian languages"
+  },
+  {
+   "date": "2026-06-11",
+   "group": "AnumAPI",
+   "title": "Redesign onto the government DBIM toolkit"
+  },
+  {
+   "date": "2026-06-20",
+   "group": "SARAL",
+   "title": "SARALDocling v1.0.1 on PyPI"
+  },
+  {
+   "date": "2026-06-29",
+   "group": "SARAL",
+   "title": "Overhauled SARAL open-sourced"
+  },
+  {
+   "date": "2026-07-06",
+   "group": "SARAL",
+   "title": "CI/CD to staging and production"
+  },
+  {
+   "date": "2026-07-10",
+   "group": "SARAL",
+   "title": "ANRF 1-minute reel pipeline"
+  },
+  {
+   "date": "2026-07-15",
+   "group": "SARAL",
+   "title": "OCR added to SARALDocling"
+  },
+  {
+   "date": "2026-07-30",
+   "group": "SARAL",
+   "title": "Gemini TTS fallback; auto-applied migrations"
+  },
+  {
+   "date": "2026-09-18",
+   "group": "SARAL",
+   "title": "Agentic + voice-agent prototype (branch)"
+  },
+  {
+   "date": "2026-10-08",
+   "group": "SARAL",
+   "title": "Security sprint begins"
+  },
+  {
+   "date": "2026-10-12",
+   "group": "SARAL",
+   "title": "23 tracked vulnerabilities closed"
+  },
+  {
+   "date": "2026-10-27",
+   "group": "SARAL",
+   "title": "600-project ANRF reel batch"
+  },
+  {
+   "date": "2026-11-06",
+   "group": "AnumAPI",
+   "title": "Discover: publication graph explorer"
+  },
+  {
+   "date": "2026-11-07",
+   "group": "AI-PMU",
+   "title": "AI-PMU Command Centre built (28 commits that day)"
+  },
+  {
+   "date": "2026-11-08",
+   "group": "SARAL",
+   "title": "Cost analytics: GCP bill per output"
+  },
+  {
+   "date": "2026-11-14",
+   "group": "SARAL",
+   "title": "1000-project ANRF PRISM batch"
+  },
+  {
+   "date": "2026-11-17",
+   "group": "SARAL",
+   "title": "Daily quota system (20 commits that day)"
+  },
+  {
+   "date": "2026-11-19",
+   "group": "SARAL",
+   "title": "Equations lane on its own Redis stream"
+  }
+ ],
+ "notes": [
+  "Counts are commits authored under my arkagme GitHub identity only; my second account, arkagme-iiit, is excluded.",
+  "Lines are hand-written source only: lockfiles, JSON/CSV/JSONL data, seed dumps, word lists, logs, generated sqlc and the shadcn UI kit are excluded.",
+  "Imported or mirrored code (open-source pushes, v2 imports) is counted separately: 172,557 lines, not included above.",
+  "Team share is from GitHub contributor stats on default branches since December 2025.",
+  "About 6 commits carry Copilot or Claude co-author trailers."
+ ],
+ "programs": [
+  {
+   "id": "saral",
+   "name": "SARAL",
+   "lede": "Rebuilt SARAL from a Python monolith into a Go + Python microservice platform, and took it to production.",
+   "points": [
+    "Architected the Go gateway, Go and Python workers on Redis Streams, Postgres, GCS and SSE; first commit 12 April.",
+    "Took SARAL from 2 outputs to 7: video, slides, poster with editing, podcast, reels, business brief and ANRF 1-minute reels, in batches of 600 and 1,000 projects.",
+    "Patent and arXiv input with an OCR fallback, 20 Indian languages, Sarvam, Bhashini and Gemini TTS fallbacks, two-pass pronunciation fixes.",
+    "ffmpeg render time cut from 30 s to 4 s; PWA, email and password auth, CI/CD to staging and production, migrations applied on deploy.",
+    "An October security sprint closing 23 tracked issues, with a repeatable security test harness.",
+    "SARAL Analytics: a product and cost dashboard with a SQLite collector and the GCP bill split per output.",
+    "SARALDocling published to PyPI with PP-OCR text recognition; SARAL released as open source twice."
+   ]
+  },
+  {
+   "id": "anumapi",
+   "name": "AnumAPI",
+   "lede": "A research-discovery portal for ANRF, taken through eight reviewed versions.",
+   "points": [
+    "Search orchestrator with Google Scholar and Vertex AI grounding; Postgres with Alembic.",
+    "v1.0.0 to v2.6.1 between 28 May and 28 June, each version shown and revised after a review meeting.",
+    "Redesigned onto the government DBIM toolkit; researcher export to CSV and PDF; an NLP module and drill-down charts.",
+    "Discover: a force-directed graph for exploring publications and talks, served from FastAPI under /api/ppc."
+   ]
+  },
+  {
+   "id": "aipmu",
+   "name": "AI-PMU",
+   "lede": "A project-management command centre, built in four days.",
+   "points": [
+    "Go server and React web app: issues with history and bulk edit, cycles, epics, saved views, board and timeline layouts.",
+    "Spreadsheet import with column mapping and a virtualised, keyboard-editable grid.",
+    "GitHub App with PR auto-linking, Google Drive indexing and Gmail sending through a bot account.",
+    "Docs and meeting minutes with Gemini summaries, a recruitment pipeline, and deployment on systemd, nginx and Litestream."
+   ]
+  },
+  {
+   "id": "pragyan",
+   "name": "Pragyan",
+   "lede": "Review tooling for research proposals.",
+   "points": [
+    "AI Review Assist moved from Flask to FastAPI; bulk upload, vagueness detection, reviewer assignment, meeting notes, voice and OCR.",
+    "Pragyan v2 backend and frontend; extra reviewers found by web search; API-key auth.",
+    "Reviewer matching on ANRF committee data covering 13,900+ members."
+   ]
+  },
+  {
+   "id": "research",
+   "name": "Other teams and personal",
+   "lede": "Smaller threads alongside the main work.",
+   "points": [
+    "Verifier experiments for diffusion language models (LLaDA and Dream on SVAMP and GSM8K).",
+    "Note-to-note linking with backlinks in crumbs, a hiring-assessment grader, this portfolio and its blog."
+   ]
+  }
+ ],
+ "groupShare": [
+  {
+   "group": "SARAL",
+   "mine": 374,
+   "total": 1047,
+   "pct": 35.7
+  },
+  {
+   "group": "AI-PMU",
+   "mine": 30,
+   "total": 81,
+   "pct": 37.0
+  },
+  {
+   "group": "Pragyan",
+   "mine": 14,
+   "total": 37,
+   "pct": 37.8
+  },
+  {
+   "group": "AnumAPI",
+   "mine": 47,
+   "total": 104,
+   "pct": 45.2
+  },
+  {
+   "group": "Other teams",
+   "mine": 9,
+   "total": 981,
+   "pct": 0.9
+  },
+  {
+   "group": "Personal",
+   "mine": 20,
+   "total": 20,
+   "pct": 100.0
+  }
+ ]
+}
