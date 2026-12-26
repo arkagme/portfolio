@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { MediaQuery } from 'svelte/reactivity';
 	import RouteTag from './RouteTag.svelte';
 	import type { GroupShare, Repo, RepoGroup } from '$lib/components/yir/types';
 
@@ -10,6 +11,8 @@
 	}
 
 	let { repos, groupShare }: Props = $props();
+
+	const narrow = new MediaQuery('max-width: 759px', false);
 
 	type Measure = 'lines' | 'commits';
 
@@ -227,7 +230,7 @@
 		{#each visibleGroups as group (group.name)}
 			<tbody>
 				<tr class="group-row">
-					<th colspan="5" scope="rowgroup">
+					<th colspan={narrow.current ? 3 : 5} scope="rowgroup">
 						<span class="group-head">
 							<span class="group-name"><RouteTag group={group.name} size="md" /> {group.name}</span>
 							<span class="sw-meta"
@@ -278,7 +281,7 @@
 
 		<tbody>
 			<tr>
-				<td class="toggle-cell" colspan="6">
+				<td class="toggle-cell" colspan={narrow.current ? 4 : 6}>
 					<button
 						class="toggle"
 						type="button"
@@ -551,19 +554,19 @@
 
 		.col-months,
 		.col-bar {
-			width: 0;
+			display: none;
 		}
 
-		.board {
-			table-layout: auto;
+		.col-tag {
+			width: 24px;
 		}
 
 		.col-value {
-			width: 88px;
+			width: 72px;
 		}
 
 		.col-mine {
-			width: 88px;
+			width: 72px;
 		}
 
 		.repo-row td.repo-cell {
@@ -572,6 +575,7 @@
 
 		.repo-name {
 			white-space: normal;
+			overflow-wrap: anywhere;
 		}
 
 		.group-head {

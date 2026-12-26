@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { MediaQuery } from 'svelte/reactivity';
 	import PressButton from './PressButton.svelte';
 	import ProgramChip from './ProgramChip.svelte';
 	import type { GroupShare, Repo, RepoGroup } from '$lib/components/yir/types';
@@ -14,6 +15,8 @@
 	}
 
 	let { repos, groupShare, measure }: Props = $props();
+
+	const narrow = new MediaQuery('max-width: 759px', false);
 
 	const MEASURE_LABELS: Record<Measure, string> = {
 		lines: 'Lines written',
@@ -152,7 +155,7 @@
 		{#each visibleGroups as group (group.name)}
 			<tbody>
 				<tr class="group-row">
-					<th colspan="4" scope="rowgroup">
+					<th colspan={narrow.current ? 2 : 4} scope="rowgroup">
 						<span class="group-head">
 							<ProgramChip group={group.name} />
 							<span class="group-totals"
@@ -406,19 +409,19 @@
 
 		.col-months,
 		.col-bar {
-			width: 0;
-		}
-
-		.repo-table {
-			table-layout: auto;
+			display: none;
 		}
 
 		.col-value {
-			width: 88px;
+			width: 72px;
 		}
 
 		.col-mine {
-			width: 100px;
+			width: 104px;
+		}
+
+		.repo-table td.c-value {
+			padding-right: 8px;
 		}
 
 		.group-totals {
@@ -432,6 +435,11 @@
 
 		.repo-name {
 			font-size: 15px;
+			overflow-wrap: anywhere;
+		}
+
+		.imported-note {
+			overflow-wrap: anywhere;
 		}
 
 		.meter-track {
