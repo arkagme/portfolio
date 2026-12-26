@@ -1,6 +1,6 @@
 /**
  * Shape of `src/lib/data/year-2026.json`, the hand-audited git history for
- * 1 December 2025 to 20 November 2026. See `.plan/design.md` for provenance.
+ * the period defined in `period.ts`. See `.plan/design.md` for provenance.
  */
 
 export interface YearPeriod {
@@ -93,7 +93,7 @@ export interface Repo {
 	first: string;
 	last: string;
 	branchOnlyCommits: number;
-	/** Twelve entries, December 2025 to November 2026. */
+	/** One entry per month of the period. */
 	monthly: number[];
 	share: RepoShare;
 }
@@ -145,9 +145,9 @@ export interface YearData {
 	totals: YearTotals;
 	/** The five busiest days, sorted by commits descending. */
 	busiestDays: DayCount[];
-	/** 355 entries, sorted ascending. */
+	/** One entry per day of the period, sorted ascending. */
 	daily: DayCount[];
-	/** 12 entries, December 2025 to November 2026. */
+	/** One entry per month of the period, in time order. */
 	monthly: MonthCount[];
 	languages: LanguageCount[];
 	repos: Repo[];

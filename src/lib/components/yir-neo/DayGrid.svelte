@@ -1,10 +1,21 @@
 <script lang="ts">
+	import {
+		DAY_MS,
+		FIRST_MONTH,
+		FIRST_YEAR,
+		PERIOD_DAYS,
+		PERIOD_DAYS_LABEL,
+		PERIOD_MONTHS,
+		PERIOD_MONTHS_LABEL,
+		PERIOD_START,
+		PERIOD_WEEKS
+	} from '$lib/components/yir/period';
 	import Chip from './Chip.svelte';
 	import NeoTip from './NeoTip.svelte';
 	import type { DayCount } from '$lib/components/yir/types';
 
 	interface Props {
-		/** One entry per day, ascending: 1 December 2025 to 20 November 2026. */
+		/** One entry per day, ascending, across the period in `period.ts`. */
 		daily: DayCount[];
 		/** The five busiest days; the top three are numbered on the grid. */
 		busiest: DayCount[];
@@ -12,13 +23,11 @@
 
 	let { daily, busiest }: Props = $props();
 
-	const DAY_MS = 86_400_000;
-	const START = Date.UTC(2025, 11, 1);
-	const END = Date.UTC(2026, 10, 20);
-	/** 355 days, 1 December 2025 to 20 November 2026. */
-	const TOTAL_DAYS = Math.round((END - START) / DAY_MS) + 1;
-	/** 51 Monday-start weeks: 1 December 2025 is a Monday. */
-	const WEEKS = Math.ceil(TOTAL_DAYS / 7);
+	const START = PERIOD_START;
+	/** The number of days in the period, inclusive. */
+	const TOTAL_DAYS = PERIOD_DAYS;
+	/** Monday-start weeks spanned by the period. */
+	const WEEKS = PERIOD_WEEKS;
 
 	const MONTHS = [
 		'Jan',
@@ -55,7 +64,7 @@
 		return Date.UTC(year, month - 1, day);
 	}
 
-	/** Days since 1 December 2025. */
+	/** Days since the start of the period. */
 	function indexOf(date: string): number {
 		return Math.round((utcOf(date) - START) / DAY_MS);
 	}
@@ -118,9 +127,9 @@
 	/** The first week containing the 1st of each month, as a single letter. */
 	let monthMarks = $derived.by(() => {
 		const marks: { week: number; letter: string }[] = [];
-		let year = 2025;
-		let month = 12;
-		for (let step = 0; step < 12; step += 1) {
+		let year = FIRST_YEAR;
+		let month = FIRST_MONTH + 1;
+		for (let step = 0; step < PERIOD_MONTHS; step += 1) {
 			const index = Math.round((Date.UTC(year, month - 1, 1) - START) / DAY_MS);
 			if (index >= 0 && index < TOTAL_DAYS) {
 				marks.push({ week: Math.floor(index / 7), letter: MONTHS[month - 1].charAt(0) });
@@ -159,7 +168,7 @@
 	let width = $state(0);
 	let wrapper = $state<HTMLDivElement>();
 
-	/** 51 columns of 7 days side by side, or 7 columns of 51 days on a phone. */
+	/** One column per week and 7 days side by side, or 7 columns and one row per week on a phone. */
 	let horizontal = $derived(width >= 560);
 
 	// Tooltip ---------------------------------------------------------------
@@ -191,9 +200,9 @@
 	}
 </script>
 
-<figure class="calendar" aria-labelledby="calendar-caption">
+<figure class="calendar" aria-labelledby="calendar-caption" style="--weeks: {WEEKS}">
 	<figcaption id="calendar-caption" class="sr-only">
-		Commits per day, 1 December 2025 to 20 November 2026
+		Commits per day, {PERIOD_DAYS_LABEL}
 	</figcaption>
 
 	<div class="plot" bind:this={wrapper} bind:clientWidth={width}>
@@ -251,7 +260,7 @@
 
 	<div class="sr-only">
 		<table>
-			<caption>Commits per month, December 2025 to November 2026</caption>
+			<caption>Commits per month, {PERIOD_MONTHS_LABEL}</caption>
 			<thead>
 				<tr>
 					<th scope="col">Month</th>
@@ -282,7 +291,7 @@
 
 	.months {
 		display: grid;
-		grid-template-columns: repeat(51, minmax(0, 1fr));
+		grid-template-columns: repeat(var(--weeks), minmax(0, 1fr));
 		gap: 3px;
 		margin-bottom: 6px;
 	}
@@ -296,7 +305,7 @@
 	.grid {
 		display: grid;
 		grid-auto-flow: column;
-		grid-template-columns: repeat(51, minmax(0, 1fr));
+		grid-template-columns: repeat(var(--weeks), minmax(0, 1fr));
 		grid-template-rows: repeat(7, auto);
 		gap: 3px;
 		padding-top: 20px;
@@ -305,7 +314,7 @@
 	.grid.vertical {
 		grid-auto-flow: row;
 		grid-template-columns: repeat(7, 20px);
-		grid-template-rows: repeat(51, 20px);
+		grid-template-rows: repeat(var(--weeks), 20px);
 		justify-content: center;
 		padding-top: 0;
 	}

@@ -10,7 +10,7 @@
 
 	let { notes, totals }: Props = $props();
 
-	/** Thousands with commas, en-US grouping: 172,557. */
+	/** Thousands with commas, en-US grouping: 185,871. */
 	function number(value: number): string {
 		return value.toLocaleString('en-US');
 	}

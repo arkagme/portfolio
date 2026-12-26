@@ -1,9 +1,10 @@
 <script lang="ts">
+	import { PERIOD_MONTHS_LABEL } from './period';
 	import Tooltip from './Tooltip.svelte';
 	import type { MonthCount } from './types';
 
 	interface Props {
-		/** Twelve entries, December 2025 to November 2026. */
+		/** One entry per month of the period, from `period.ts`. */
 		monthly: MonthCount[];
 	}
 
@@ -152,7 +153,7 @@
 				{width}
 				height={TOTAL}
 				role="group"
-				aria-label="Commits and hand-written lines per month, December 2025 to November 2026"
+				aria-label="Commits and hand-written lines per month, {PERIOD_MONTHS_LABEL}"
 			>
 				{#each months as month, index (month.month)}
 					{#if active === month.month}
@@ -251,7 +252,7 @@
 
 	<div class="sr-only">
 		<table>
-			<caption>Commits and hand-written lines per month, December 2025 to November 2026</caption>
+			<caption>Commits and hand-written lines per month, {PERIOD_MONTHS_LABEL}</caption>
 			<thead>
 				<tr>
 					<th scope="col">Month</th>

@@ -1,4 +1,10 @@
 <script lang="ts">
+	import {
+		FIRST_MONTH,
+		FIRST_YEAR,
+		PERIOD_MONTHS,
+		PERIOD_MONTHS_LABEL
+	} from '$lib/components/yir/period';
 	import RouteTag from './RouteTag.svelte';
 	import Tip from './Tip.svelte';
 	import type { GroupShare, Milestone, Repo, RepoGroup } from '$lib/components/yir/types';
@@ -53,17 +59,13 @@
 		'Personal'
 	];
 
-	/** The period opens on December 2025; the twelve months run from there. */
-	const FIRST_MONTH = 11;
-	const FIRST_YEAR = 2025;
-
 	/** Label column, transposed gutter and lane heights, in px. */
 	const LEFT = 200;
 	const MOBILE_GUTTER = 64;
 	const NARROW = 760;
 
-	/** Twelve months, December 2025 to November 2026. */
-	const months = Array.from({ length: 12 }, (_, index) => {
+	/** One entry per month of the period, from `period.ts`. */
+	const months = Array.from({ length: PERIOD_MONTHS }, (_, index) => {
 		const month = (FIRST_MONTH + index) % 12;
 		const year = FIRST_YEAR + Math.floor((FIRST_MONTH + index) / 12);
 		return { short: MONTHS[month], full: MONTHS_FULL[month], year };
@@ -71,7 +73,7 @@
 
 	interface Lane {
 		group: RepoGroup;
-		/** Twelve entries, December 2025 to November 2026. */
+		/** One entry per month of the period. */
 		monthly: number[];
 		commits: number;
 		pct: number | null;
@@ -83,7 +85,7 @@
 			const rows = repos.filter((repo) => repo.group === group);
 			if (rows.length === 0) continue;
 
-			const monthly = Array.from({ length: 12 }, () => 0);
+			const monthly = Array.from({ length: PERIOD_MONTHS }, () => 0);
 			for (const repo of rows) {
 				repo.monthly.forEach((count, index) => {
 					monthly[index] += count;
@@ -109,7 +111,7 @@
 	let cellWidth = $derived(
 		vertical
 			? Math.max(0, width - MOBILE_GUTTER) / Math.max(1, lanes.length)
-			: Math.max(0, width - LEFT) / 12
+			: Math.max(0, width - LEFT) / PERIOD_MONTHS
 	);
 
 	/** Area, not width, carries the count: side = 4 + (cell - 4) * sqrt(c / max). */
@@ -155,7 +157,12 @@
 	}
 </script>
 
-<figure class="timetable" bind:this={frame} bind:clientWidth={width}>
+<figure
+	class="timetable"
+	bind:this={frame}
+	bind:clientWidth={width}
+	style="--months: {PERIOD_MONTHS}"
+>
 	{#if width > 0}
 		{#if !vertical}
 			<div class="head-row">
@@ -248,7 +255,7 @@
 	.head-row,
 	.lane {
 		display: grid;
-		grid-template-columns: 200px repeat(12, minmax(0, 1fr));
+		grid-template-columns: 200px repeat(var(--months), minmax(0, 1fr));
 	}
 
 	.head-row {

@@ -345,7 +345,7 @@
 	}
 
 	.col-months {
-		width: 156px;
+		width: 170px;
 	}
 
 	.col-bar {

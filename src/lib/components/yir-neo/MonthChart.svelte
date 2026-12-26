@@ -1,9 +1,10 @@
 <script lang="ts">
+	import { PERIOD_MONTHS_LABEL } from '$lib/components/yir/period';
 	import NeoTip from './NeoTip.svelte';
 	import type { MonthCount } from '$lib/components/yir/types';
 
 	interface Props {
-		/** Twelve entries, December 2025 to November 2026. */
+		/** One entry per month of the period, from `period.ts`. */
 		monthly: MonthCount[];
 	}
 
@@ -101,11 +102,11 @@
 	}
 </script>
 
-<figure class="chart">
+<figure class="chart" style="--months: {months.length}">
 	<span class="row-label top">Commits</span>
 
 	<div class="plot" bind:this={plot}>
-		<div class="bars" role="group" aria-label="Commits per month, December 2025 to November 2026">
+		<div class="bars" role="group" aria-label="Commits per month, {PERIOD_MONTHS_LABEL}">
 			{#each months as month (month.month)}
 				<button
 					class="slot"
@@ -158,7 +159,7 @@
 
 	<div class="sr-only">
 		<table>
-			<caption>Commits and lines written per month, December 2025 to November 2026</caption>
+			<caption>Commits and lines written per month, {PERIOD_MONTHS_LABEL}</caption>
 			<thead>
 				<tr>
 					<th scope="col">Month</th>
@@ -219,7 +220,7 @@
 
 	.bars {
 		display: grid;
-		grid-template-columns: repeat(12, minmax(0, 1fr));
+		grid-template-columns: repeat(var(--months), minmax(0, 1fr));
 		height: 100%;
 	}
 
@@ -267,7 +268,7 @@
 	.axis {
 		grid-column: 2;
 		display: grid;
-		grid-template-columns: repeat(12, minmax(0, 1fr));
+		grid-template-columns: repeat(var(--months), minmax(0, 1fr));
 		text-align: center;
 	}
 

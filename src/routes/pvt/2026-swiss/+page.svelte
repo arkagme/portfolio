@@ -57,7 +57,7 @@
 				<figure class="figure">
 					<div class="numeral">{number(data.totals.commits)}</div>
 					<figcaption class="figure-label">
-						commits, <span class="date">1&nbsp;Dec&nbsp;2025&nbsp;–&nbsp;20&nbsp;Nov&nbsp;2026</span
+						commits, <span class="date">1&nbsp;Dec&nbsp;2025&nbsp;–&nbsp;26&nbsp;Dec&nbsp;2026</span
 						>
 					</figcaption>
 				</figure>
@@ -98,7 +98,7 @@
 			<div class="sw-rule"></div>
 			<div class="sw-head">
 				<h2 id="rhythm-heading">Monthly rhythm</h2>
-				<p class="sw-meta">Peak: November, 106 commits in 20 days</p>
+				<p class="sw-meta">Peak: November, 114 commits</p>
 			</div>
 
 			<MonthBars monthly={data.monthly} />
@@ -150,7 +150,7 @@
 			<div class="sw-rule"></div>
 			<div class="sw-head">
 				<h2 id="timetable-heading">Programs by month</h2>
-				<p class="sw-meta">SARAL ran all 12 months</p>
+				<p class="sw-meta">SARAL ran all 13 months</p>
 			</div>
 
 			<Timetable repos={data.repos} groupShare={data.groupShare} milestones={data.milestones} />
@@ -184,7 +184,7 @@
 			<div class="sw-rule"></div>
 			<div class="sw-head">
 				<h2 id="notes-heading">Method</h2>
-				<p class="sw-meta">Generated 20 Nov 2026 from git history</p>
+				<p class="sw-meta">Generated 26 Dec 2026 from git history</p>
 			</div>
 
 			<div class="sw-grid">

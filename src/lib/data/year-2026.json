@@ -1,37 +1,37 @@
 {
  "period": {
   "start": "2025-12-01",
-  "end": "2026-11-20",
-  "label": "December 2025 to 20 November 2026"
+  "end": "2026-12-26",
+  "label": "December 2025 to 26 December 2026"
  },
  "author": {
   "login": "arkagme",
   "name": "Arkaprava Gaine"
  },
  "totals": {
-  "commits": 612,
-  "mergeCommits": 80,
-  "repos": 30,
-  "activeDays": 171,
-  "calendarDays": 355,
+  "commits": 638,
+  "mergeCommits": 85,
+  "repos": 31,
+  "activeDays": 179,
+  "calendarDays": 391,
   "weekendDays": 39,
   "longestStreak": {
    "days": 14,
    "from": "2026-10-30",
    "to": "2026-11-12"
   },
-  "linesAdded": 374621,
-  "linesRemoved": 56615,
-  "docsAdded": 33725,
-  "importedLines": 172557,
-  "prsOpened": 40,
-  "prsMerged": 34,
-  "branchOnlyCommits": 120,
+  "linesAdded": 386905,
+  "linesRemoved": 61393,
+  "docsAdded": 35976,
+  "importedLines": 185871,
+  "prsOpened": 42,
+  "prsMerged": 39,
+  "branchOnlyCommits": 129,
   "securityIssuesClosed": 23,
   "sharedRepoCommitShare": {
-   "mine": 455,
-   "total": 1259,
-   "pct": 36.1,
+   "mine": 466,
+   "total": 1682,
+   "pct": 27.7,
    "repos": 18,
    "scope": "DemocratiseResearch repositories with other contributors"
   }
@@ -1477,6 +1477,150 @@
   },
   {
    "date": "2026-11-20",
+   "commits": 5
+  },
+  {
+   "date": "2026-11-21",
+   "commits": 0
+  },
+  {
+   "date": "2026-11-22",
+   "commits": 0
+  },
+  {
+   "date": "2026-11-23",
+   "commits": 0
+  },
+  {
+   "date": "2026-11-24",
+   "commits": 1
+  },
+  {
+   "date": "2026-11-25",
+   "commits": 2
+  },
+  {
+   "date": "2026-11-26",
+   "commits": 0
+  },
+  {
+   "date": "2026-11-27",
+   "commits": 0
+  },
+  {
+   "date": "2026-11-28",
+   "commits": 0
+  },
+  {
+   "date": "2026-11-29",
+   "commits": 0
+  },
+  {
+   "date": "2026-11-30",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-01",
+   "commits": 8
+  },
+  {
+   "date": "2026-12-02",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-03",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-04",
+   "commits": 1
+  },
+  {
+   "date": "2026-12-05",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-06",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-07",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-08",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-09",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-10",
+   "commits": 3
+  },
+  {
+   "date": "2026-12-11",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-12",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-13",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-14",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-15",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-16",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-17",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-18",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-19",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-20",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-21",
+   "commits": 1
+  },
+  {
+   "date": "2026-12-22",
+   "commits": 5
+  },
+  {
+   "date": "2026-12-23",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-24",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-25",
+   "commits": 0
+  },
+  {
+   "date": "2026-12-26",
    "commits": 0
   }
  ],
@@ -1538,30 +1682,35 @@
   },
   {
    "month": "2026-11",
-   "commits": 106,
-   "linesAdded": 125959
+   "commits": 114,
+   "linesAdded": 131691
+  },
+  {
+   "month": "2026-12",
+   "commits": 18,
+   "linesAdded": 6552
   }
  ],
  "languages": [
   {
    "name": "TypeScript",
-   "lines": 120249
+   "lines": 127066
   },
   {
    "name": "Python",
-   "lines": 86635
+   "lines": 86653
   },
   {
    "name": "Go",
-   "lines": 69637
+   "lines": 74006
   },
   {
    "name": "JavaScript",
-   "lines": 49364
+   "lines": 49365
   },
   {
    "name": "CSS",
-   "lines": 25113
+   "lines": 26168
   },
   {
    "name": "HTML",
@@ -1577,23 +1726,23 @@
   },
   {
    "name": "YAML",
-   "lines": 3100
+   "lines": 3124
   }
  ],
  "repos": [
   {
    "id": "saral-overhaul-backend",
-   "name": "SARAL overhaul \u00b7 backend",
+   "name": "SARAL overhaul · backend",
    "group": "SARAL",
-   "commits": 137,
-   "linesAdded": 68237,
-   "linesRemoved": 17246,
-   "docsAdded": 7606,
+   "commits": 142,
+   "linesAdded": 72018,
+   "linesRemoved": 17352,
+   "docsAdded": 7961,
    "importedLines": 0,
-   "activeDays": 68,
+   "activeDays": 70,
    "first": "2026-04-11",
-   "last": "2026-11-19",
-   "branchOnlyCommits": 14,
+   "last": "2026-12-22",
+   "branchOnlyCommits": 16,
    "monthly": [
     0,
     0,
@@ -1606,12 +1755,13 @@
     7,
     10,
     25,
-    23
+    24,
+    4
    ],
    "share": {
-    "mine": 123,
-    "total": 388,
-    "pct": 31.7,
+    "mine": 126,
+    "total": 436,
+    "pct": 28.9,
     "basis": "team",
     "note": null
    }
@@ -1641,7 +1791,8 @@
     0,
     0,
     0,
-    24
+    24,
+    0
    ],
    "share": {
     "mine": 24,
@@ -1655,14 +1806,14 @@
    "id": "saral-analytics",
    "name": "SARAL Analytics",
    "group": "SARAL",
-   "commits": 112,
-   "linesAdded": 47671,
-   "linesRemoved": 8963,
+   "commits": 117,
+   "linesAdded": 49727,
+   "linesRemoved": 9007,
    "docsAdded": 1548,
    "importedLines": 0,
-   "activeDays": 32,
+   "activeDays": 34,
    "first": "2026-01-21",
-   "last": "2026-11-19",
+   "last": "2026-11-25",
    "branchOnlyCommits": 1,
    "monthly": [
     0,
@@ -1676,12 +1827,49 @@
     0,
     0,
     4,
-    23
+    28,
+    0
    ],
    "share": {
-    "mine": 111,
-    "total": 122,
-    "pct": 91.0,
+    "mine": 116,
+    "total": 179,
+    "pct": 64.8,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "anumapi-baseline",
+   "name": "AnumAPI",
+   "group": "AnumAPI",
+   "commits": 57,
+   "linesAdded": 46875,
+   "linesRemoved": 11774,
+   "docsAdded": 14052,
+   "importedLines": 0,
+   "activeDays": 23,
+   "first": "2026-05-19",
+   "last": "2026-12-01",
+   "branchOnlyCommits": 9,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    12,
+    17,
+    0,
+    6,
+    0,
+    0,
+    14,
+    8
+   ],
+   "share": {
+    "mine": 48,
+    "total": 397,
+    "pct": 12.1,
     "basis": "team",
     "note": null
    }
@@ -1711,6 +1899,7 @@
     3,
     0,
     0,
+    0,
     0
    ],
    "share": {
@@ -1722,52 +1911,17 @@
    }
   },
   {
-   "id": "anumapi-baseline",
-   "name": "AnumAPI",
-   "group": "AnumAPI",
-   "commits": 49,
-   "linesAdded": 42014,
-   "linesRemoved": 7250,
-   "docsAdded": 12468,
-   "importedLines": 0,
-   "activeDays": 22,
-   "first": "2026-05-19",
-   "last": "2026-11-11",
-   "branchOnlyCommits": 2,
-   "monthly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    12,
-    17,
-    0,
-    6,
-    0,
-    0,
-    14
-   ],
-   "share": {
-    "mine": 47,
-    "total": 104,
-    "pct": 45.2,
-    "basis": "team",
-    "note": null
-   }
-  },
-  {
    "id": "saral-overhaul-frontend",
-   "name": "SARAL overhaul \u00b7 frontend",
+   "name": "SARAL overhaul · frontend",
    "group": "SARAL",
-   "commits": 81,
-   "linesAdded": 29715,
-   "linesRemoved": 8644,
+   "commits": 83,
+   "linesAdded": 29788,
+   "linesRemoved": 8649,
    "docsAdded": 26,
    "importedLines": 0,
-   "activeDays": 42,
+   "activeDays": 44,
    "first": "2026-04-15",
-   "last": "2026-11-19",
+   "last": "2026-12-22",
    "branchOnlyCommits": 9,
    "monthly": [
     0,
@@ -1781,12 +1935,13 @@
     0,
     13,
     7,
-    15
+    15,
+    2
    ],
    "share": {
-    "mine": 72,
-    "total": 396,
-    "pct": 18.2,
+    "mine": 74,
+    "total": 420,
+    "pct": 17.6,
     "basis": "team",
     "note": null
    }
@@ -1816,6 +1971,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "share": {
@@ -1828,7 +1984,7 @@
   },
   {
    "id": "SARAL-Dev-BackEnd",
-   "name": "SARAL (legacy) \u00b7 backend",
+   "name": "SARAL (legacy) · backend",
    "group": "SARAL",
    "commits": 47,
    "linesAdded": 14716,
@@ -1844,6 +2000,7 @@
     18,
     26,
     3,
+    0,
     0,
     0,
     0,
@@ -1886,7 +2043,8 @@
     0,
     0,
     0,
-    1
+    1,
+    0
    ],
    "share": {
     "mine": 1,
@@ -1912,6 +2070,7 @@
    "monthly": [
     11,
     4,
+    0,
     0,
     0,
     0,
@@ -1956,6 +2115,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "share": {
@@ -1988,6 +2148,7 @@
     0,
     3,
     4,
+    0,
     0,
     0,
     0,
@@ -2026,6 +2187,7 @@
     0,
     0,
     2,
+    0,
     0
    ],
    "share": {
@@ -2061,6 +2223,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "share": {
@@ -2073,7 +2236,7 @@
   },
   {
    "id": "SARAl-Dev-FrontEnd",
-   "name": "SARAL (legacy) \u00b7 frontend",
+   "name": "SARAL (legacy) · frontend",
    "group": "SARAL",
    "commits": 14,
    "linesAdded": 2502,
@@ -2089,6 +2252,7 @@
     2,
     10,
     2,
+    0,
     0,
     0,
     0,
@@ -2131,6 +2295,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "share": {
@@ -2142,8 +2307,44 @@
    }
   },
   {
+   "id": "portfolio",
+   "name": "Portfolio",
+   "group": "Personal",
+   "commits": 12,
+   "linesAdded": 2315,
+   "linesRemoved": 175,
+   "docsAdded": 535,
+   "importedLines": 0,
+   "activeDays": 5,
+   "first": "2025-12-02",
+   "last": "2026-11-20",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    6,
+    1,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    0
+   ],
+   "share": {
+    "mine": 10,
+    "total": 10,
+    "pct": 100.0,
+    "basis": "solo",
+    "note": "Solo repository"
+   }
+  },
+  {
    "id": "saral-backend-v2",
-   "name": "SARAL v2 \u00b7 backend",
+   "name": "SARAL v2 · backend",
    "group": "SARAL",
    "commits": 12,
    "linesAdded": 1428,
@@ -2166,6 +2367,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "share": {
@@ -2177,43 +2379,8 @@
    }
   },
   {
-   "id": "portfolio",
-   "name": "Portfolio",
-   "group": "Personal",
-   "commits": 10,
-   "linesAdded": 1414,
-   "linesRemoved": 153,
-   "docsAdded": 535,
-   "importedLines": 0,
-   "activeDays": 4,
-   "first": "2025-12-02",
-   "last": "2026-08-03",
-   "branchOnlyCommits": 0,
-   "monthly": [
-    6,
-    1,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0
-   ],
-   "share": {
-    "mine": 10,
-    "total": 10,
-    "pct": 100.0,
-    "basis": "solo",
-    "note": "Solo repository"
-   }
-  },
-  {
    "id": "saral-frontend-v2",
-   "name": "SARAL v2 \u00b7 frontend",
+   "name": "SARAL v2 · frontend",
    "group": "SARAL",
    "commits": 10,
    "linesAdded": 931,
@@ -2230,6 +2397,7 @@
     0,
     3,
     7,
+    0,
     0,
     0,
     0,
@@ -2271,6 +2439,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "share": {
@@ -2306,6 +2475,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "share": {
@@ -2332,6 +2502,7 @@
    "monthly": [
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -2376,6 +2547,7 @@
     7,
     0,
     0,
+    0,
     0
    ],
    "share": {
@@ -2384,6 +2556,42 @@
     "pct": 0.7,
     "basis": "team",
     "note": null
+   }
+  },
+  {
+   "id": "arkagme",
+   "name": "GitHub profile",
+   "group": "Personal",
+   "commits": 6,
+   "linesAdded": 612,
+   "linesRemoved": 77,
+   "docsAdded": 316,
+   "importedLines": 0,
+   "activeDays": 2,
+   "first": "2026-11-18",
+   "last": "2026-12-10",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    3
+   ],
+   "share": {
+    "mine": 3,
+    "total": 3,
+    "pct": 100.0,
+    "basis": "solo",
+    "note": "Solo repository"
    }
   },
   {
@@ -2411,14 +2619,15 @@
     0,
     0,
     0,
-    3
+    3,
+    0
    ],
    "share": {
-    "mine": 3,
-    "total": 3,
-    "pct": 100.0,
-    "basis": "solo",
-    "note": "Solo repository"
+    "mine": 2,
+    "total": 13,
+    "pct": 15.4,
+    "basis": "team",
+    "note": null
    }
   },
   {
@@ -2446,12 +2655,13 @@
     0,
     0,
     1,
+    0,
     0
    ],
    "share": {
     "mine": 1,
-    "total": 7,
-    "pct": 14.3,
+    "total": 8,
+    "pct": 12.5,
     "basis": "team",
     "note": null
    }
@@ -2481,46 +2691,12 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "share": {
     "mine": 1,
     "total": 1,
-    "pct": 100.0,
-    "basis": "solo",
-    "note": "Solo repository"
-   }
-  },
-  {
-   "id": "arkagme",
-   "name": "GitHub profile",
-   "group": "Personal",
-   "commits": 3,
-   "linesAdded": 0,
-   "linesRemoved": 0,
-   "docsAdded": 4,
-   "importedLines": 0,
-   "activeDays": 1,
-   "first": "2026-11-18",
-   "last": "2026-11-18",
-   "branchOnlyCommits": 0,
-   "monthly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    3
-   ],
-   "share": {
-    "mine": 3,
-    "total": 3,
     "pct": 100.0,
     "basis": "solo",
     "note": "Solo repository"
@@ -2549,6 +2725,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0
@@ -2582,6 +2759,7 @@
     0,
     0,
     9,
+    0,
     0,
     0,
     0,
@@ -2621,12 +2799,49 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "share": {
     "mine": 13,
     "total": 24,
     "pct": 54.2,
+    "basis": "team",
+    "note": null
+   }
+  },
+  {
+   "id": "FL-Journal",
+   "name": "FL-Journal (federated learning)",
+   "group": "Other teams",
+   "commits": 1,
+   "linesAdded": 0,
+   "linesRemoved": 0,
+   "docsAdded": 0,
+   "importedLines": 13314,
+   "activeDays": 1,
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "branchOnlyCommits": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "share": {
+    "mine": 1,
+    "total": 3,
+    "pct": 33.3,
     "basis": "team",
     "note": null
    }
@@ -2662,30 +2877,6 @@
    "pct": 100.0
   },
   {
-   "repo": "saral-analytics",
-   "name": "SARAL Analytics",
-   "total": 122,
-   "contributors": [
-    {
-     "login": "arkagme",
-     "commits": 111,
-     "isMe": true
-    },
-    {
-     "login": "sahas-01",
-     "commits": 9,
-     "isMe": false
-    },
-    {
-     "login": "prem-kumar-sharma",
-     "commits": 2,
-     "isMe": false
-    }
-   ],
-   "mine": 111,
-   "pct": 91.0
-  },
-  {
    "repo": "SARALDocling",
    "name": "SARALDocling",
    "total": 9,
@@ -2706,7 +2897,7 @@
   },
   {
    "repo": "saral-backend-v2",
-   "name": "SARAL v2 \u00b7 backend",
+   "name": "SARAL v2 · backend",
    "total": 18,
    "contributors": [
     {
@@ -2727,6 +2918,40 @@
    ],
    "mine": 12,
    "pct": 66.7
+  },
+  {
+   "repo": "saral-analytics",
+   "name": "SARAL Analytics",
+   "total": 179,
+   "contributors": [
+    {
+     "login": "arkagme",
+     "commits": 116,
+     "isMe": true
+    },
+    {
+     "login": "sahas-01",
+     "commits": 37,
+     "isMe": false
+    },
+    {
+     "login": "claude",
+     "commits": 23,
+     "isMe": false
+    },
+    {
+     "login": "prem-kumar-sharma",
+     "commits": 2,
+     "isMe": false
+    },
+    {
+     "login": "Vanyaa26",
+     "commits": 1,
+     "isMe": false
+    }
+   ],
+   "mine": 116,
+   "pct": 64.8
   },
   {
    "repo": "saral-opensource-monorepo",
@@ -2754,7 +2979,7 @@
   },
   {
    "repo": "saral-frontend-v2",
-   "name": "SARAL v2 \u00b7 frontend",
+   "name": "SARAL v2 · frontend",
    "total": 17,
    "contributors": [
     {
@@ -2811,25 +3036,6 @@
    "pct": 45.8
   },
   {
-   "repo": "anumapi-baseline",
-   "name": "AnumAPI",
-   "total": 104,
-   "contributors": [
-    {
-     "login": "prem-kumar-sharma",
-     "commits": 57,
-     "isMe": false
-    },
-    {
-     "login": "arkagme",
-     "commits": 47,
-     "isMe": true
-    }
-   ],
-   "mine": 47,
-   "pct": 45.2
-  },
-  {
    "repo": "aireviewassist",
    "name": "AI Review Assist",
    "total": 21,
@@ -2869,42 +3075,42 @@
   },
   {
    "repo": "saral-overhaul-backend",
-   "name": "SARAL overhaul \u00b7 backend",
-   "total": 388,
+   "name": "SARAL overhaul · backend",
+   "total": 436,
    "contributors": [
     {
      "login": "arkagme",
-     "commits": 123,
+     "commits": 126,
      "isMe": true
     },
     {
      "login": "Vanyaa26",
-     "commits": 65,
-     "isMe": false
-    },
-    {
-     "login": "prem-kumar-sharma",
-     "commits": 61,
+     "commits": 75,
      "isMe": false
     },
     {
      "login": "sahas-01",
-     "commits": 60,
+     "commits": 73,
+     "isMe": false
+    },
+    {
+     "login": "prem-kumar-sharma",
+     "commits": 68,
      "isMe": false
     },
     {
      "login": "loadinglit",
-     "commits": 40,
+     "commits": 46,
+     "isMe": false
+    },
+    {
+     "login": "claude",
+     "commits": 22,
      "isMe": false
     },
     {
      "login": "SIDDHANTCOOKIE",
      "commits": 17,
-     "isMe": false
-    },
-    {
-     "login": "claude",
-     "commits": 13,
      "isMe": false
     },
     {
@@ -2918,12 +3124,12 @@
      "isMe": false
     }
    ],
-   "mine": 123,
-   "pct": 31.7
+   "mine": 126,
+   "pct": 28.9
   },
   {
    "repo": "SARAL-Dev-BackEnd",
-   "name": "SARAL (legacy) \u00b7 backend",
+   "name": "SARAL (legacy) · backend",
    "total": 25,
    "contributors": [
     {
@@ -2947,32 +3153,32 @@
   },
   {
    "repo": "saral-overhaul-frontend",
-   "name": "SARAL overhaul \u00b7 frontend",
-   "total": 396,
+   "name": "SARAL overhaul · frontend",
+   "total": 420,
    "contributors": [
     {
      "login": "sahas-01",
-     "commits": 113,
+     "commits": 121,
      "isMe": false
     },
     {
      "login": "prem-kumar-sharma",
-     "commits": 75,
+     "commits": 81,
      "isMe": false
     },
     {
      "login": "arkagme",
-     "commits": 72,
+     "commits": 74,
      "isMe": true
     },
     {
      "login": "loadinglit",
-     "commits": 55,
+     "commits": 57,
      "isMe": false
     },
     {
      "login": "Vanyaa26",
-     "commits": 43,
+     "commits": 49,
      "isMe": false
     },
     {
@@ -2986,12 +3192,12 @@
      "isMe": false
     },
     {
-     "login": "cursoragent",
+     "login": "dependabot[bot]",
      "commits": 4,
      "isMe": false
     },
     {
-     "login": "dependabot[bot]",
+     "login": "cursoragent",
      "commits": 4,
      "isMe": false
     },
@@ -3001,8 +3207,8 @@
      "isMe": false
     }
    ],
-   "mine": 72,
-   "pct": 18.2
+   "mine": 74,
+   "pct": 17.6
   },
   {
    "repo": "saral-extension",
@@ -3026,11 +3232,11 @@
   {
    "repo": "Scrutiny-agent-arg",
    "name": "Scrutiny agent",
-   "total": 7,
+   "total": 8,
    "contributors": [
     {
      "login": "Vanyaa26",
-     "commits": 6,
+     "commits": 7,
      "isMe": false
     },
     {
@@ -3040,11 +3246,45 @@
     }
    ],
    "mine": 1,
-   "pct": 14.3
+   "pct": 12.5
+  },
+  {
+   "repo": "anumapi-baseline",
+   "name": "AnumAPI",
+   "total": 397,
+   "contributors": [
+    {
+     "login": "prem-kumar-sharma",
+     "commits": 312,
+     "isMe": false
+    },
+    {
+     "login": "arkagme",
+     "commits": 48,
+     "isMe": true
+    },
+    {
+     "login": "loadinglit",
+     "commits": 18,
+     "isMe": false
+    },
+    {
+     "login": "claude",
+     "commits": 15,
+     "isMe": false
+    },
+    {
+     "login": "sahas-01",
+     "commits": 4,
+     "isMe": false
+    }
+   ],
+   "mine": 48,
+   "pct": 12.1
   },
   {
    "repo": "SARAl-Dev-FrontEnd",
-   "name": "SARAL (legacy) \u00b7 frontend",
+   "name": "SARAL (legacy) · frontend",
    "total": 10,
    "contributors": [
     {
@@ -3408,14 +3648,34 @@
    "date": "2026-11-19",
    "group": "SARAL",
    "title": "Equations lane on its own Redis stream"
+  },
+  {
+   "date": "2026-11-24",
+   "group": "SARAL",
+   "title": "ANRF project scraper CLI (branch)"
+  },
+  {
+   "date": "2026-11-25",
+   "group": "SARAL",
+   "title": "Sarvam spend added to cost analytics"
+  },
+  {
+   "date": "2026-12-01",
+   "group": "AnumAPI",
+   "title": "PPC interface overhaul: landing, explorers, records (branch)"
+  },
+  {
+   "date": "2026-12-22",
+   "group": "SARAL",
+   "title": "Three free outputs for new users; regional-language audio fix"
   }
  ],
  "notes": [
   "Counts are commits authored under my arkagme GitHub identity only; my second account, arkagme-iiit, is excluded.",
   "Lines are hand-written source only: lockfiles, JSON/CSV/JSONL data, seed dumps, word lists, logs, generated sqlc and the shadcn UI kit are excluded.",
-  "Imported or mirrored code (open-source pushes, v2 imports) is counted separately: 172,557 lines, not included above.",
+  "Imported or mirrored code (open-source pushes, v2 imports) is counted separately: 185,871 lines, not included above.",
   "Team share is from GitHub contributor stats on default branches since December 2025.",
-  "About 6 commits carry Copilot or Claude co-author trailers."
+  "About 9 commits carry Copilot or Claude co-author trailers."
  ],
  "programs": [
   {
@@ -3428,7 +3688,7 @@
     "Patent and arXiv input with an OCR fallback, 20 Indian languages, Sarvam, Bhashini and Gemini TTS fallbacks, two-pass pronunciation fixes.",
     "ffmpeg render time cut from 30 s to 4 s; PWA, email and password auth, CI/CD to staging and production, migrations applied on deploy.",
     "An October security sprint closing 23 tracked issues, with a repeatable security test harness.",
-    "SARAL Analytics: a product and cost dashboard with a SQLite collector and the GCP bill split per output.",
+    "SARAL Analytics: a product and cost dashboard with a SQLite collector the GCP bill split per output, and Sarvam spend.",
     "SARALDocling published to PyPI with PP-OCR text recognition; SARAL released as open source twice."
    ]
   },
@@ -3440,7 +3700,8 @@
     "Search orchestrator with Google Scholar and Vertex AI grounding; Postgres with Alembic.",
     "v1.0.0 to v2.6.1 between 28 May and 28 June, each version shown and revised after a review meeting.",
     "Redesigned onto the government DBIM toolkit; researcher export to CSV and PDF; an NLP module and drill-down charts.",
-    "Discover: a force-directed graph for exploring publications and talks, served from FastAPI under /api/ppc."
+    "Discover: a force-directed graph for exploring publications and talks, served from FastAPI under /api/ppc.",
+    "A December pass over the PPC interface: landing, search, explorers, record pages and scorecard."
    ]
   },
   {
@@ -3477,15 +3738,15 @@
  "groupShare": [
   {
    "group": "SARAL",
-   "mine": 374,
-   "total": 1047,
-   "pct": 35.7
+   "mine": 384,
+   "total": 1176,
+   "pct": 32.7
   },
   {
    "group": "AI-PMU",
    "mine": 30,
-   "total": 81,
-   "pct": 37.0
+   "total": 92,
+   "pct": 32.6
   },
   {
    "group": "Pragyan",
@@ -3495,15 +3756,15 @@
   },
   {
    "group": "AnumAPI",
-   "mine": 47,
-   "total": 104,
-   "pct": 45.2
+   "mine": 48,
+   "total": 397,
+   "pct": 12.1
   },
   {
    "group": "Other teams",
-   "mine": 9,
-   "total": 981,
-   "pct": 0.9
+   "mine": 10,
+   "total": 984,
+   "pct": 1.0
   },
   {
    "group": "Personal",

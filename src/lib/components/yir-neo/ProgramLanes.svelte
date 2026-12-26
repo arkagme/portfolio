@@ -1,4 +1,10 @@
 <script lang="ts">
+	import {
+		FIRST_MONTH,
+		FIRST_YEAR,
+		PERIOD_MONTHS,
+		PERIOD_MONTHS_LABEL
+	} from '$lib/components/yir/period';
 	import NeoTip from './NeoTip.svelte';
 	import ProgramChip from './ProgramChip.svelte';
 	import type { GroupShare, Milestone, Repo, RepoGroup } from '$lib/components/yir/types';
@@ -69,10 +75,7 @@
 		Personal: 'var(--c-orange)'
 	};
 
-	/** The period opens on December 2025; the twelve months run from there. */
-	const FIRST_MONTH = 11;
-	const FIRST_YEAR = 2025;
-
+	/** `FIRST_MONTH` and `FIRST_YEAR` come from `period.ts`; the months run from there. */
 	function monthIndexOf(index: number): number {
 		return (FIRST_MONTH + index) % 12;
 	}
@@ -91,8 +94,8 @@
 		return `${MONTHS_FULL[monthIndexOf(index)]} ${yearOf(index)}`;
 	}
 
-	const MONTH_SHORT = MONTHS.map((_, index) => monthShortOf(index));
-	const MONTH_NAMES = MONTHS.map((_, index) => monthNameOf(index));
+	const MONTH_SHORT = Array.from({ length: PERIOD_MONTHS }, (_, index) => monthShortOf(index));
+	const MONTH_NAMES = Array.from({ length: PERIOD_MONTHS }, (_, index) => monthNameOf(index));
 
 	/** Label column, month band and lane height, in px; kept in step with the CSS below. */
 	const LABEL = 200;
@@ -105,7 +108,7 @@
 	interface Lane {
 		group: RepoGroup;
 		short: string;
-		/** Twelve entries, December 2025 to November 2026. */
+		/** One entry per month of the period. */
 		monthly: number[];
 		commits: number;
 		/** My rounded share of the program's commits; null when there is no team. */
@@ -120,7 +123,7 @@
 		const out: Lane[] = [];
 		for (const group of LANE_ORDER) {
 			const rows = repos.filter((repo) => repo.group === group);
-			const monthly = Array.from({ length: 12 }, () => 0);
+			const monthly = Array.from({ length: PERIOD_MONTHS }, () => 0);
 			for (const repo of rows) {
 				repo.monthly.forEach((count, index) => {
 					monthly[index] += count;
@@ -154,7 +157,7 @@
 	let frame = $state<HTMLDivElement>();
 
 	let vertical = $derived(width > 0 && width < NARROW);
-	let cellWidth = $derived(Math.max(0, width - LABEL) / 12);
+	let cellWidth = $derived(Math.max(0, width - LABEL) / PERIOD_MONTHS);
 	let squareMax = $derived(Math.max(0, Math.min(cellWidth, LANE) - 10));
 	let columnWidth = $derived(
 		width > 0 ? Math.max(0, (width - MOBILE_LABEL) / Math.max(1, lanes.length)) : 0
@@ -204,14 +207,14 @@
 </script>
 
 <figure class="lanes-figure">
-	<div class="plot" bind:this={frame} bind:clientWidth={width}>
+	<div class="plot" bind:this={frame} bind:clientWidth={width} style="--months: {PERIOD_MONTHS}">
 		{#if width > 0}
 			{#if vertical}
 				<div
 					class="mobile"
 					style="grid-template-columns: {MOBILE_LABEL}px repeat({lanes.length}, minmax(0, 1fr))"
 					role="group"
-					aria-label="Commits per program per month, December 2025 to November 2026"
+					aria-label="Commits per program per month, {PERIOD_MONTHS_LABEL}"
 				>
 					<span></span>
 					{#each lanes as lane (lane.group)}
@@ -256,7 +259,7 @@
 				<div
 					class="lane-list"
 					role="group"
-					aria-label="Commits per program per month, December 2025 to November 2026"
+					aria-label="Commits per program per month, {PERIOD_MONTHS_LABEL}"
 				>
 					{#each lanes as lane (lane.group)}
 						<div class="lane">
@@ -304,7 +307,7 @@
 
 	<div class="sr-only">
 		<table>
-			<caption>Commits per program per month, December 2025 to November 2026</caption>
+			<caption>Commits per program per month, {PERIOD_MONTHS_LABEL}</caption>
 			<thead>
 				<tr>
 					<th scope="col">Program</th>
@@ -348,7 +351,7 @@
 	.band,
 	.lane {
 		display: grid;
-		grid-template-columns: 200px repeat(12, minmax(0, 1fr));
+		grid-template-columns: 200px repeat(var(--months), minmax(0, 1fr));
 		align-items: center;
 	}
 

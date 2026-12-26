@@ -1,5 +1,16 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import {
+		DAY_MS,
+		FIRST_MONTH,
+		FIRST_YEAR,
+		PERIOD_DAYS,
+		PERIOD_DAYS_LABEL,
+		PERIOD_MONTHS,
+		PERIOD_MONTHS_LABEL,
+		PERIOD_START,
+		PERIOD_WEEKS
+	} from './period';
 	import Tooltip from './Tooltip.svelte';
 	import type { DayCount } from './types';
 
@@ -12,13 +23,11 @@
 
 	let { daily, busiest }: Props = $props();
 
-	const DAY_MS = 86_400_000;
-	const START = Date.UTC(2025, 11, 1);
-	const END = Date.UTC(2026, 10, 20);
-	/** 355 days, 1 December 2025 to 20 November 2026. */
-	const TOTAL_DAYS = Math.round((END - START) / DAY_MS) + 1;
-	/** 51 ISO weeks, Monday start. */
-	const COLUMNS = Math.ceil(TOTAL_DAYS / 7);
+	const START = PERIOD_START;
+	/** The number of days in the period, inclusive. */
+	const TOTAL_DAYS = PERIOD_DAYS;
+	/** Monday-start weeks spanned by the period. */
+	const COLUMNS = PERIOD_WEEKS;
 
 	/** Left gutter and top gutter, horizontal layout. */
 	const GUTTER_X = 32;
@@ -75,7 +84,7 @@
 		return Date.UTC(year, month - 1, day);
 	}
 
-	/** Days since 1 December 2025. */
+	/** Days since the start of the period. */
 	function indexOf(date: string): number {
 		return Math.round((utcOf(date) - START) / DAY_MS);
 	}
@@ -139,9 +148,9 @@
 	/** The first column whose week contains the 1st of each month. */
 	let monthLabels = $derived.by(() => {
 		const labels: { week: number; label: string; short: string }[] = [];
-		let year = 2025;
-		let month = 12;
-		for (let step = 0; step < 12; step += 1) {
+		let year = FIRST_YEAR;
+		let month = FIRST_MONTH + 1;
+		for (let step = 0; step < PERIOD_MONTHS; step += 1) {
 			const index = Math.round((Date.UTC(year, month - 1, 1) - START) / DAY_MS);
 			if (index >= 0 && index < TOTAL_DAYS) {
 				labels.push({
@@ -306,7 +315,7 @@
 					width={svgWidth}
 					height={svgHeight}
 					role="group"
-					aria-label="Commits per day, 1 December 2025 to 20 November 2026"
+					aria-label="Commits per day, {PERIOD_DAYS_LABEL}"
 				>
 					{#if horizontal}
 						{#each monthLabels as month (month.week)}
@@ -388,7 +397,7 @@
 
 	<div class="sr-only">
 		<table>
-			<caption>Commits per month, December 2025 to November 2026</caption>
+			<caption>Commits per month, {PERIOD_MONTHS_LABEL}</caption>
 			<thead>
 				<tr>
 					<th scope="col">Month</th>

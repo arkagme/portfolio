@@ -3,7 +3,7 @@
 	import type { Milestone } from '$lib/components/yir/types';
 
 	interface Props {
-		/** All 32 dated events of the year, ascending. */
+		/** All dated events of the year, ascending. */
 		milestones: Milestone[];
 	}
 

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { PERIOD_MONTHS } from './period';
 	import Tooltip from './Tooltip.svelte';
 	import type { GroupShare, Repo } from './types';
 
@@ -32,9 +33,9 @@
 		'Dec'
 	];
 
-	/** Squares in the activity strip: 12 months, 8px each, 3px apart. */
+	/** Squares in the activity strip: one per month of the period, 8px each, 3px apart. */
 	const STRIP_STEP = 11;
-	const STRIP_WIDTH = 12 * 8 + 11 * 3;
+	const STRIP_WIDTH = PERIOD_MONTHS * 8 + (PERIOD_MONTHS - 1) * 3;
 
 	let measure = $state<Measure>('lines');
 	let expanded = $state(false);
@@ -450,7 +451,7 @@
 
 	.row {
 		display: grid;
-		grid-template-columns: minmax(150px, 1.4fr) 129px minmax(80px, 1fr) 80px 88px;
+		grid-template-columns: minmax(150px, 1.4fr) 140px minmax(80px, 1fr) 80px 88px;
 		grid-template-areas: 'name strip bar value mine';
 		column-gap: 16px;
 		align-items: center;
@@ -652,7 +653,7 @@
 
 	@media (max-width: 719px) {
 		.row {
-			grid-template-columns: 129px minmax(0, 1fr) 80px;
+			grid-template-columns: 140px minmax(0, 1fr) 80px;
 			grid-template-areas:
 				'name name mine'
 				'strip bar value';

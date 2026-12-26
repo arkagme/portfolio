@@ -2,7 +2,7 @@
 	import type { Milestone } from './types';
 
 	interface Props {
-		/** All 32 dated events of the year, ascending. */
+		/** All dated events of the year, ascending. */
 		milestones: Milestone[];
 	}
 

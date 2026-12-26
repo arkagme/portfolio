@@ -71,7 +71,7 @@
 	<section class="masthead yir-grid" aria-labelledby="masthead-heading">
 		<div class="strip yir-col-wide">
 			<a class="mono strip-home" href="/">arkagme.com</a>
-			<span class="mono strip-meta">Private, not indexed · generated 20 Nov 2026</span>
+			<span class="mono strip-meta">Private, not indexed · generated 26 Dec 2026</span>
 		</div>
 
 		<h1 class="yir-h1 headline yir-col-wide" id="masthead-heading">2026, in commits</h1>
@@ -81,7 +81,7 @@
 		</p>
 
 		<p class="lede yir-col-main">
-			Between 1 December 2025 and 20 November 2026 I made <span class="accent-figure"
+			Between 1 December 2025 and 26 December 2026 I made <span class="accent-figure"
 				>{number(data.totals.commits)}</span
 			>
 			commits across {number(data.totals.repos)} repositories, on {number(data.totals.activeDays)} of
@@ -102,8 +102,8 @@
 		</div>
 
 		<h2 class="yir-h2 yir-col-main" id="calendar-heading">
-			Code on {number(data.totals.activeDays)} of {number(data.totals.calendarDays)} days, and the busiest
-			stretch came last
+			Code on {number(data.totals.activeDays)} of {number(data.totals.calendarDays)} days, with the busiest
+			stretch in November
 		</h2>
 
 		<p class="yir-caption yir-col-main">
@@ -120,7 +120,7 @@
 	<section class="yir-section yir-grid" aria-labelledby="rhythm-heading">
 		<div class="yir-col-margin">
 			<Margin marker={2}>
-				November covers only 20 days and is still the busiest month: 106 commits.
+				November is the busiest month: 114 commits. December runs to the 26th.
 			</Margin>
 		</div>
 
@@ -141,8 +141,8 @@
 	<section class="yir-section yir-grid" aria-labelledby="ledger-heading">
 		<div class="yir-col-margin">
 			<Margin marker={3}>
-				Imported code, mirrors and copied open-source pushes (172,557 lines) are left out of the
-				line counts.
+				Imported code, mirrors and copied open-source pushes ({number(data.totals.importedLines)}
+				lines) are left out of the line counts.
 			</Margin>
 		</div>
 

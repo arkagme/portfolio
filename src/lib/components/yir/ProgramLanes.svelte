@@ -1,4 +1,13 @@
 <script lang="ts">
+	import {
+		DAY_MS,
+		FIRST_MONTH,
+		FIRST_YEAR,
+		PERIOD_DAYS,
+		PERIOD_MONTHS,
+		PERIOD_MONTHS_LABEL,
+		PERIOD_START
+	} from './period';
 	import Tooltip from './Tooltip.svelte';
 	import type { GroupShare, Milestone, Repo, RepoGroup } from './types';
 
@@ -60,10 +69,7 @@
 		Personal: 'Pers'
 	};
 
-	/** The period opens on December 2025; the twelve months run from there. */
-	const FIRST_MONTH = 11;
-	const FIRST_YEAR = 2025;
-
+	/** `FIRST_MONTH` and `FIRST_YEAR` come from `period.ts`; the months run from there. */
 	function monthIndexOf(index: number): number {
 		return (FIRST_MONTH + index) % 12;
 	}
@@ -83,9 +89,12 @@
 		return `${MONTHS_FULL[monthIndexOf(index)]} ${yearOf(index)}`;
 	}
 
-	const MONTH_LABELS = MONTHS.map((_, index) => monthLabelOf(index));
-	const MONTH_SHORT = MONTHS.map((_, index) => MONTHS[monthIndexOf(index)]);
-	const MONTH_NAMES = MONTHS.map((_, index) => monthNameOf(index));
+	const MONTH_LABELS = Array.from({ length: PERIOD_MONTHS }, (_, index) => monthLabelOf(index));
+	const MONTH_SHORT = Array.from(
+		{ length: PERIOD_MONTHS },
+		(_, index) => MONTHS[monthIndexOf(index)]
+	);
+	const MONTH_NAMES = Array.from({ length: PERIOD_MONTHS }, (_, index) => monthNameOf(index));
 
 	/** Label column, month band, lane height and the milestone strip, in px. */
 	const LEFT = 136;
@@ -99,15 +108,12 @@
 	const MOBILE_HEADER = 20;
 	const MOBILE_ROW = 32;
 
-	const DAY_MS = 86_400_000;
-	const START = Date.UTC(2025, 11, 1);
-	/** 355 days, 1 December 2025 to 20 November 2026. */
-	const PERIOD_DAYS = 355;
+	const START = PERIOD_START;
 
 	interface Lane {
 		group: RepoGroup;
 		short: string;
-		/** Twelve entries, December 2025 to November 2026. */
+		/** One entry per month of the period. */
 		monthly: number[];
 		commits: number;
 		/** My rounded share of the program's commits; null when there is no team. */
@@ -122,7 +128,7 @@
 		const out: Lane[] = [];
 		for (const group of LANE_ORDER) {
 			const rows = repos.filter((repo) => repo.group === group);
-			const monthly = Array.from({ length: 12 }, () => 0);
+			const monthly = Array.from({ length: PERIOD_MONTHS }, () => 0);
 			for (const repo of rows) {
 				repo.monthly.forEach((count, index) => {
 					monthly[index] += count;
@@ -153,14 +159,14 @@
 
 	let vertical = $derived(width > 0 && width < NARROW);
 	let plotWidth = $derived(Math.max(0, width - LEFT));
-	let cellWidth = $derived(plotWidth / 12);
+	let cellWidth = $derived(plotWidth / PERIOD_MONTHS);
 	let columnWidth = $derived(
 		width > 0 ? Math.max(0, (width - MOBILE_GUTTER) / Math.max(1, lanes.length)) : 0
 	);
 
 	let lanesBottom = $derived(MONTH_BAND + lanes.length * LANE_HEIGHT);
 	let desktopHeight = $derived(lanesBottom + STRIP_HEIGHT);
-	let mobileHeight = $derived(MOBILE_HEADER + 12 * MOBILE_ROW);
+	let mobileHeight = $derived(MOBILE_HEADER + PERIOD_MONTHS * MOBILE_ROW);
 
 	/** Thousands with commas, en-US grouping: 1,259. */
 	function number(value: number): string {
@@ -204,7 +210,7 @@
 		return Date.UTC(year, month - 1, day);
 	}
 
-	/** Days since 1 December 2025. */
+	/** Days since the start of the period. */
 	function dayIndexOf(date: string): number {
 		return Math.round((utcOf(date) - START) / DAY_MS);
 	}
@@ -273,7 +279,7 @@
 					{width}
 					height={mobileHeight}
 					role="group"
-					aria-label="Commits per program per month, December 2025 to November 2026"
+					aria-label="Commits per program per month, {PERIOD_MONTHS_LABEL}"
 				>
 					{#each lanes as lane, column (lane.group)}
 						<text class="month" x={xOf(column)} y="14" text-anchor="middle">{lane.short}</text>
@@ -298,9 +304,9 @@
 					<line
 						class="gridline"
 						x1={MOBILE_GUTTER}
-						y1={MOBILE_HEADER + 12 * MOBILE_ROW}
+						y1={MOBILE_HEADER + PERIOD_MONTHS * MOBILE_ROW}
 						x2={width}
-						y2={MOBILE_HEADER + 12 * MOBILE_ROW}
+						y2={MOBILE_HEADER + PERIOD_MONTHS * MOBILE_ROW}
 					/>
 
 					{#each lanes as lane, column (lane.group)}
@@ -346,7 +352,7 @@
 					width={plotWidth}
 					height={desktopHeight}
 					role="group"
-					aria-label="Commits per program per month, December 2025 to November 2026"
+					aria-label="Commits per program per month, {PERIOD_MONTHS_LABEL}"
 				>
 					{#each MONTH_LABELS as label, column (column)}
 						<text class="month" x={xOf(column)} y="12" text-anchor="middle">{label}</text>
@@ -430,11 +436,11 @@
 
 	<div class="sr-only">
 		<table>
-			<caption>Commits per program per month, December 2025 to November 2026</caption>
+			<caption>Commits per program per month, {PERIOD_MONTHS_LABEL}</caption>
 			<thead>
 				<tr>
 					<th scope="col">Program</th>
-					{#each MONTH_LABELS as label (label)}
+					{#each MONTH_LABELS as label, column (column)}
 						<th scope="col">{label}</th>
 					{/each}
 					<th scope="col">Total</th>
